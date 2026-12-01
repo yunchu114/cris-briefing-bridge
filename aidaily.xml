@@ -20,7 +20,18 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <itunes:category text="Technology" />
-    <lastBuildDate>Mon, 30 Nov 2026 03:33:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:35:38 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-01 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最重要的讯号是大模型基础设施的扩展效率问题正被认真解决——Google 在 Ironwood TPU 上把 DeepSeek-V3 规模的 MoE 训练从 2048 扩到 8192 晶片，八周内吞吐量提升到 1.8 倍，对大规模集群训练 MoE 的团队是硬核参考。第二条主线是多模态与边缘部署持续成熟：Mistral 开源的 Clipstral 统一图片、影片、多语言文字嵌入，IBM 的 Granite Docling V2 把文件转结构化资料做到单 GPU 18 页/秒，加上 Liquid AI 的 LFM3-1.7B 在手机上跑出 80 tokens/秒，显示「轻量化+可部署」正取代单纯堆参数。</p><p><b>今日重点：</b><br>• <b>Mistral 推出多模态嵌入模型 Clipstral</b> (Mistral AI News): Mistral 开源 1.2B 多模态嵌入模型 Clipstral，统一图像影片文本嵌入空间，Apache 2.0 可直接拿来做 RAG 与多模态检索。<br>• <b>Ironwood TPU 上的 MoE 模型训练基准：扩展至 8192 晶片</b> (Google AI Developers Blog): Google 在 Ironwood TPU 8192 晶片上跑 DeepSeek-V3 级 MoE 预训练，八周内吞吐量提升 1.56–1.82 倍，可参考其 FP8 与核心优化方案。<br>• <b>Granite Docling V2：用于端到端文件转换的紧凑视觉语言模型</b> (Hugging Face Blog): IBM 开源 Granite Docling V2（500M/2B），500M 版单 GPU 达 18.49 页/秒，适合大量文件转结构化资料做 RAG。<br>• <b>AI 模型「遗忘」可靠吗？对抗性测试揭露遗忘缺陷</b> (Microsoft Research): Microsoft 测出六种主流机器遗忘法在对抗提示下仍泄露 72.8%–84.3% 目标资讯，做模型合规与隐私删除的团队要重新评估验证方式。<br>• <b>GitHub Copilot 程式码审查：多个代理胜于盲点</b> (GitHub Blog (AI &amp; ML)): GitHub Copilot 用多个小型审查器组合取代单一强模型，三个 60% 命中率审查器组合后达 94%，同成本下抓出更多缺陷。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-01.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-01-audio</guid>
+      <pubDate>Tue, 01 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-01.mp3" length="2698368" type="audio/mpeg" />
+      <itunes:duration>2:49</itunes:duration>
+      <itunes:summary><![CDATA[今天最重要的讯号是大模型基础设施的扩展效率问题正被认真解决——Google 在 Ironwood TPU 上把 DeepSeek-V3 规模的 MoE 训练从 2048 扩到 8192 晶片，八周内吞吐量提升到 1.8 倍，对大规模集群训练 MoE 的团队是硬核参考。第二条主线是多模态与边缘部署持续成熟：Mistral 开源的 Clipstral 统一图片、影片、多语言文字嵌入，IBM 的 Granite Docling V2 把文件转结构化资料做到单 GPU 18 页/秒，加上 Liquid ]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-11-27 AI 晨报快递</title>
       <description><![CDATA[<p>数学证明与模型推论效率是今天最硬核的两条主线。OpenAI宣称证明矩阵乘法指数ω=9/4，同日Anthropic发布VP≠VNP、Google Cogentic也丢出预印本，AI辅助数学研究短时间集中爆发，值得持续关注后续能否经得起同侪审视。推论与部署端持续精炼：llama.cpp新增BF16矩阵运算优化、NVIDIA Nemotron 3.5 Parse用合成资料与推测解码加速文件解析，加上Hugging Face的AMD效能仪表板，显示大家越来越在意同样模型怎么跑得更省更快，而非只追新模型。第三条线是治理与组织落地：澳洲通过数位注意义务法要求AI聊天机器人主动防范伤害内容，圣地牙哥市则用生成式AI省下近4.8万工时，一边监管收紧、一边实际省钱，两者会同时影响企业导入AI的节奏。</p><p><b>今日重点：</b><br>• <b>NVIDIA Nemotron 3.5 Parse：文件解析模型扩展</b> (Hugging Face Blog): NVIDIA Nemotron 3.5 Parse新增合成资料与DFlash2推测器，做RAG文件解析可直接拿去微调表格辨识。<br>• <b>llama.cpp b12780：支援 BF16 格式的矩阵运算优化</b> (llama.cpp Releases): llama.cpp b12780让MUL_MAT支援BF16来源格式并优化CUDA，混合精度推理可省记忆体。<br>• <b>澳洲通过数位注意义务法案，AI 聊天机器人和社群平台须减害</b> (iThome): 澳洲新法要求AI聊天机器人防范成瘾设计，违规罚全球营收5%，做澳洲市场产品要先过合规关。<br>• <b>Vercel AI SDK：@ai-sdk/xai@5.0.52 修复大型串流事件支援</b> (Vercel AI SDK Releases): Vercel AI SDK把串流事件上限从64MiB提到512MiB，解决多张base64大图回应串流失败的问题。<br>• <b>圣地牙哥市用生成式 AI 省下 4.75 万工时</b> (iThome): 圣地牙哥市府用生成式AI处理文书省下4.75万工时，约380万美元，可当政府/大型组织导入ROI参考案例。</p>]]></description>
@@ -305,17 +316,6 @@
       <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-02.mp3" length="1760640" type="audio/mpeg" />
       <itunes:duration>1:50</itunes:duration>
       <itunes:summary><![CDATA[推理层的部署优化是今天真正的主线：NVIDIA 将 DeepSeek-V4.1-Flash 做 NVFP4 量化，475GB 砍到400GB 且六项基准几乎零损失；llama.cpp 连发两版补齐 OpenCL 量化格式与 SYCL 后端，强化 Adreno GPU、Qualcomm 行动端相容性；vLLM 也同步推出新版本。这说明大模型能否落地，现在拼的是量化与推理后端的工程细节，而非单纯比参数量。第二条主线是 Agent 协作与工具链标准化，GitHub Copilot Fusion 把多模]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-01 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得留意的是 Agent 从玩具走向真正的生产力工具，成本、稳定性与人机分工的细节开始被认真对待。第一条主线是边缘与本地化：Liquid AI 的 LFM3 压到 1GB 可在手机跑，Unsloth 把 Qwen-Image-2.1-Turbo 量化到 2.47GB，显示模型瘦身与本地部署已是主流需求。第二条主线是 Agent 工程化与成本治理：AWS 针对 Bedrock Agent 工作流发布成本管理指南，点出多次模型呼叫比单轮对话更难控费；PydanticAI 新增 ModelFallback、llama.cpp 修正共享前缀快取，都是在解决大规模 Agent 跑起来后的稳定性与成本问题，日文社群也有人实测 Claude Agent SDK 的快取效益，数字具体可估算成本。</p><p><b>今日重点：</b><br>• <b>PydanticAI v2.64.0 版本发布</b> (PydanticAI Releases): PydanticAI 2.64.0 新增 ModelFallback 与动态系统提示，但 Coder 工具严格模式改预设关闭，升级前要检查既有 Agent 行为是否受影响。<br>• <b>Amazon Bedrock 成本管理完全指南：FinOps 与平台团队的实践手册</b> (AWS ML Blog): AWS 指出 Agent 工作流因多次模型呼叫比传统对话助手更难控成本，提供追踪与预算归属方法供财务与工程对帐。<br>• <b>Amazon Bedrock AgentCore：Agent 建置的网页应用实时预览</b> (AWS ML Blog): Bedrock AgentCore 让 Agent 编辑的网页应用每次改动秒级即时预览，免去先部署再检视的等待，加快原型迭代。<br>• <b>llama.cpp b12023 版本</b> (llama.cpp Releases): llama.cpp b12023 修复多工共享前缀时决策输出嵌入遗失的问题，批次推理搭配 Agent 并发查询的场景要更新。<br>• <b>Qt 推出 Clate 嵌入式介面设计工具，支援 AI 生成与 QML 汇出</b> (iThome): Qt Clate 0.6 Beta 内建 Claude Agent，用自然语言生成嵌入式装置介面并直接汇出 QML 给工程师串接。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-01.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-01-audio</guid>
-      <pubDate>Sun, 01 Nov 2026 03:30:02 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-01.mp3" length="2682240" type="audio/mpeg" />
-      <itunes:duration>2:48</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得留意的是 Agent 从玩具走向真正的生产力工具，成本、稳定性与人机分工的细节开始被认真对待。第一条主线是边缘与本地化：Liquid AI 的 LFM3 压到 1GB 可在手机跑，Unsloth 把 Qwen-Image-2.1-Turbo 量化到 2.47GB，显示模型瘦身与本地部署已是主流需求。第二条主线是 Agent 工程化与成本治理：AWS 针对 Bedrock Agent 工作流发布成本管理指南，点出多次模型呼叫比单轮对话更难控费；PydanticAI 新增 ModelFal]]></itunes:summary>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
