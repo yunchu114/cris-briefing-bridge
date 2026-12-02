@@ -1,1 +1,257 @@
-{"date":"2026-12-01","podcast":{"audio_url":"","duration":"9分46秒","title":"晨间充电站（2026-11-30）"},"sections":[{"id":"ai","items":[{"summary":"路透跟进称新成立的密码学事件审查小组初评认为，Anthropic 的攻击远不足以攻破 NIST 后量子标准，RSA、HTTPS 与比特币目前都安全。","title":"Anthropic 加密风波落定：密码学家初评称攻击远未攻破 NIST 后量子标准","url":"https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/"},{"summary":"Anthropic CEO Amodei 宣布，新前沿模型用于改进下一代模型前须设等待期，下一代预训练至少推迟六周以完善安全护栏。","title":"Amodei 给递归自我改进上“限速”：新模型用于改进下一代之前须等一等","url":"https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"},{"summary":"AI Explained 新片提到 Gemini 4 Helium 疑似现身测试、新 Claude Opus 检查点思考时长翻倍，但两点均为单源、未独立证实，只作风向参考。","title":"Gemini 4 Helium 疑似现身测试、新 Claude Opus 检查点思考时长翻倍","url":"https://www.youtube.com/watch?v=Agmh_Ouqugg"}],"title":"AI 前沿科技"},{"id":"x","items":[{"summary":"11 月 30 日起登上 8 个平台热榜榜首，全网热度第一的航天大新闻。","title":"神舟二十三号飞船成功着陆","url":"https://x.com/search?q=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7&f=live"},{"summary":"理论计算机科学家 Scott Aaronson 透露，有多方可靠消息佐证的传闻称强大 AI 模型已攻破一些存在数十年的密码学难题，引发金融与政府加密体系安全担忧。","title":"AI 或已攻破密码学核心难题","url":"https://x.com/search?q=Anthropic%20%E5%AF%86%E7%A0%81%E5%AD%A6&f=live"},{"summary":"复职仅 7 天的黄仁勋 12 月 1 日接受众议院三委员会闭门质询，12 月 3 日作为唯一证人出席参议院银行委员会公开听证，GTC 华盛顿站主题演讲改由四位高管分担。","title":"黄仁勋今明两天连上国会","url":"https://x.com/search?q=%E9%BB%84%E4%BB%81%E5%8B%8B%20%E5%9B%BD%E4%BC%9A%E5%90%AC%E8%AF%81&f=live"},{"summary":"世预赛加时 100-101 惜败黎巴嫩，李弘权 30 分、周琦 21+15，赛后官方致歉，球迷讨论热烈。","title":"中国男篮加时 100-101 不敌黎巴嫩","url":"https://x.com/search?q=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%20%E9%BB%8E%E5%B7%B4%E5%AB%A9&f=live"},{"summary":"@yetone 的实验把 AI 垃圾号抓去审 PR，原帖 38.4 万浏览、221 次派活只换来 1 单有据审查，是中文区本轮互动最高的 AI 话题。","title":"苦役池：把 AI 垃圾号抓去审 PR","url":"https://x.com/search?q=%E8%8B%A6%E5%BD%B9%E6%B1%A0&f=live"},{"summary":"多位中文区用户发帖称账号被整号封禁，已有解封个案，申诉分层经验帖也在传，条款与申诉路径成讨论焦点。","title":"Google 账号整号被封","url":"https://x.com/search?q=Google%20%E8%B4%A6%E5%8F%B7%E8%A2%AB%E5%B0%81&f=live"},{"summary":"马斯克发帖“Chinese X is 牛逼”，6.5 万赞、1 万转发，浏览量破 690 万，网友在猜是谁教的。","title":"马斯克发帖“Chinese X is 牛逼”","url":"https://x.com/search?q=%E9%A9%AC%E6%96%AF%E5%85%8B%20Chinese%20X&f=live"},{"summary":"微博实时热榜第 1（115 万热度），跑腿把救命药放电梯后被陌生男子拿走，配送存放安全引争议。","title":"女子救命药被跑腿放电梯遭男子偷走","url":"https://x.com/search?q=%E6%95%91%E5%91%BD%E8%8D%AF%20%E7%94%B5%E6%A2%AF%20%E8%A2%AB%E5%81%B7&f=live"},{"summary":"微博热榜前列的新发现，冥王星地貌影像引发围观。","title":"人类首次看见冥王星山脉","url":"https://x.com/search?q=%E5%86%A5%E7%8E%8B%E6%98%9F%20%E5%B1%B1%E8%84%89&f=live"},{"summary":"商务部、海关总署公布决定，自 2026 年 12 月 29 日起，满足特定参数的腿式机器人、一体化关节及相关软件技术纳入出口管制，出口需申请许可。","title":"腿式机器人相关物项出口管制","url":"https://x.com/search?q=%E8%85%BF%E5%BC%8F%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6&f=live"},{"summary":"真正聪明的人正在拒绝承认并最大化利用 agentic superintelligence，新的杠杆在正确分配 token 与分发创造的价值，即规模化智能。","title":"Guillermo Rauch：解谜优势正在商品化，新杠杆在规模化智能","url":"https://x.com/rauchg/status/2127185069630713936"},{"summary":"前沿模型极擅长搜索与重组已有知识、可能加速科学，但搜索概念空间不等于扩展它，若机器把低垂果实摘光，人类根本发现能力可能慢慢萎缩。","title":"Amjad Masad：AI 加速科学的悖论","url":"https://x.com/amasad/status/2127126504438214988"},{"summary":"应用 AI 的真正机会在长周期 agent：集成、升级、评估、上下文腐烂与 human-in-the-loop 几乎每个用例都要重新解决，各垂直领域会出现 agent swarm 平台。","title":"Aaron Levie：应用 AI 的真正机会在长周期 agent","url":"https://x.com/levie/status/2127123010494865813"},{"summary":"华尔街对 AI 太悲观可以理解，但“过去预测未来”的图表很幼稚，值得更好的判断。","title":"Swyx：华尔街对 AI 太悲观可以理解，但预测图表很幼稚","url":"https://x.com/swyx/status/2127281826184265814"},{"summary":"想读的 newsletter 是真正个人化、脆弱、能引发情绪反应的文章，纯新闻与技巧类内容不如让 agent 读完再向 AI 追问细节。","title":"Peter Yang：想读真正个人化、能引发情绪反应的 newsletter","url":"https://x.com/petergyang/status/2127235086038995064"},{"summary":"已把 agent swarm 切到 Neon，但即使企业 key 也撞上速率限制。","title":"Garry Tan：agent swarm 切到 Neon 仍撞速率限制","url":"https://x.com/garrytan/status/2127257333114036375"}],"title":"推特热议"},{"id":"world","items":[{"summary":"11 月 29 日西班牙提前大选中，人民党 132 席携手 Vox 52 席赢得绝对多数，极右翼有望 50 年来首次进入中央政府，桑切斯辞任社工党领袖。","title":"西班牙大选右转：人民党携手 Vox 赢得多数，桑切斯辞任社工党领袖","url":"https://www.thetimes.com/world/europe/article/spain-election-results-2026-latest-news-live-jdsdchmz0"},{"summary":"金正恩 11 月 30 日晚乘专列离平壤，应习近平邀请对中国进行国事访问，是朝鲜领导人自金日成 1982 年以来首次对华国事访问。","title":"金正恩乘专列赴华，展开首次对华国事访问","url":"https://www.reuters.com/world/china/north-koreas-kim-jong-un-leaves-china-visit-kcna-reports-2026-11-30/"},{"summary":"Anthropic 称未发布的 Claude 模型协助发现了一种量子算法，可在理论上更快求解后量子加密标准背后的部分数学难题，但对当今已部署系统没有实际影响，同时下一代预训练推迟至少六周。","title":"Anthropic 称发现后量子加密理论弱点，并推迟新模型训练至少六周","url":"https://www.thetimes.com/business/technology/article/anthropic-shares-rise-as-dario-amodei-says-it-has-delayed-new-model-xt2dtf6rd"},{"summary":"以色列安全内阁批准与“和平委员会”的部队地位协定，允许国际稳定部队以试点规模进入加沙，首要任务是解除哈马斯武装并训练新的巴勒斯坦警察部队。","title":"以色列放行加沙国际稳定部队先遣部署，特朗普和平计划迈出关键一步","url":"https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9"},{"summary":"安理会第十轮非正式意向性投票仍未打破僵局，古特雷斯任期 12 月 31 日结束，若年底前无法达成一致，联合国可能需要一名看守秘书长。","title":"联合国秘书长选举第十轮投票仍陷僵局，古特雷斯任期只剩一个月","url":"https://www.reuters.com/world/china/nusseibeh-gains-ground-un-chief-race-remains-deadlocked-2026-11-30/"},{"summary":"中纪委 11 月 24 日通报上海市委书记陈吉宁涉嫌严重违纪违法正接受调查，他是 2022 年二十大以来第四位落马的政治局委员。","title":"上海市委书记陈吉宁被查，习近平整肃浪潮令官员不安","url":"https://www.cnn.com/2026/11/24/china/china-chen-jining-investigated-purge-intl-hnk?cid=external-feeds_iluminar_meta"},{"summary":"美国政府警告在华美国企业，北京在供应链与遵守外国法律方面的规则从根本上改变了格局，在华经营风险显著上升。","title":"美国警告在华美企面临“加剧”的商业风险","url":"https://helixnews.one/source/financial-times"},{"summary":"据彭博社援引知情人士报道，塔塔集团董事会已批准上市提案，拟将其控股公司上市，或成印度资本市场近年来最受瞩目的大型 IPO 之一。","title":"塔塔集团董事会批准上市提案，印度最大财团拟登陆资本市场","url":"https://www.reuters.com/world/india/indias-tata-approves-proposal-list-bloomberg-news-reports-2026-11-30/"},{"summary":"黄仁勋 12 月 1–2 日参加众议院三委员会闭门访谈、12 月 3 日出席参议院银行委员会公开听证，议员关注先进 AI 芯片是否经中间商走私流入中国。","title":"黄仁勋赴国会就芯片走私与出口管制作证，英伟达强化合规体系","url":"https://foxbusiness.com/fox-news-tech/nvidia-ceo-jensen-huang-heads-capitol-hill-chipmaker-faces-scrutiny-over-china"},{"summary":"比特币 11 月收于约 5.9 万美元附近，单月下跌约 25%，为 2022 年 6 月以来最差月度表现，市值蒸发超过 3500 亿美元。","title":"比特币 11 月暴跌约 25%，创 2022 年以来最差单月","url":"https://www.pymnts.com/cryptocurrency/2026/bitcoin-loses-350-billion-in-cryptos-worst-month-since-2022/"},{"summary":"尽管中东产油国出口持续恢复，布伦特与 WTI 原油 11 月均下跌约 20%，为 6 月以来首次月度下跌，国际能源署预计全球石油市场最快本季度转为供应过剩。","title":"油价 11 月跌约 20%，为 6 月以来首个月度下跌","url":"https://live.euronext.com/en/financial-news/oil-falls-and-marks-first-monthly-loss-june-middle-east-exports"},{"summary":"一场强劲的太平洋风暴 12 月 1 日袭击南加州，国家气象局罕见发布最高级别过量降雨风险预警，洛杉矶市长已签署地方紧急状态并敦促市民居家办公。","title":"洛杉矶迎数年一遇暴雨，市长吁居民居家办公、215 处房产接撤离令","url":"https://www.usatoday.com/story/news/state/california/los-angeles/2026/11/28/southern-california-atmospheric-river-flooding-tuesday/92992739007/"},{"summary":"菲律宾前总统杜特尔特 11 月 30 日在海牙国际刑事法院出庭受审，对三项反人类罪指控表示不认罪，庭审预计持续至 2027 年。","title":"杜特尔特在国际刑事法院开庭受审，当庭否认反人类罪指控","url":"https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens"},{"summary":"Netflix 聘请前华纳兄弟电影业务负责人 Abdy 与 De Luca 组建全新电影厂牌，每年出品五部影片，两人 12 月 7 日上任。","title":"Netflix 挖走华纳前电影掌门 Abdy 与 De Luca，另立新厂牌每年拍五部电影","url":"https://www.thewrap.com/creative-content/movies/mike-de-luca-pam-abdy-head-to-netflix/"},{"summary":"最新一期《经济学人》以“I, Dishwasher”为封面，指出通用人形机器人正以超出多数人预期的速度走进家庭，一家中国厂商的人形机器人均价两年内已下降 72%。","title":"《经济学人》封面：人形机器人走进家庭，比预期来得更快","url":"https://intellicurious.com/2026/11/26/the-economist-magazine-november-28-2026/"}],"title":"国际新闻"},{"id":"sports","items":[{"summary":"纳入 45 篇系统综述的伞状综述显示，肌酸对力量、瘦体重收益最一致，尤其配合抗阻训练时，实测肾小球滤过率与肾损伤标志物无显著变化。","title":"肌酸 45 篇系统综述大盘点：力量、瘦体重收益最稳，肾脏安全信号仍是好的","url":"https://www.mdpi.com/2072-6643/18/22/3776"},{"summary":"45 人 8 周试验显示，55% 1RM 的拉长位半程膝伸肌训练与 80% 1RM 大重量全程的股外侧肌厚度增长无差异，且肌束长度增长更优。","title":"膝盖不友好时，轻重量拉长位半程也能长肉","url":"https://www.ovid.com/jnls/nsca-jscr/abstract/10.1519/jsc.0000000000005561~moderate-intensity-resistance-training-with-partial?redirectionsource=fulltextview"},{"summary":"纳入 15 项随机试验的网状荟萃分析显示，运动加限时进食比同样运动不限进食时间多减脂肪约 1.85kg，TRE 加有氧加力量混合训练减脂最多。","title":"运动之外再把进食时间收窄，脂肪能多减约 1.85kg","url":"https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1966901/full"},{"summary":"McMaster 团队机制综述指出，机械张力是抗阻训练增肌的首要且必需驱动，练后激素短暂升高与泵感没有促进增肌的因果证据。","title":"泵感、激素飙升、肌浆肥大都不直接长肉，真正驱动增肌的是机械张力","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080/"},{"summary":"RP 新片用同一道菜的常规版与低卡版做对照，展示法式吐司、火鸡贝果三明治等三餐如何把热量压到极低、同时还像一顿正经饭。","title":"RP 新片：用“极低热量”拼出三餐——法式吐司、火鸡贝果三明治","url":"https://www.youtube.com/watch?v=rer1b1QXPJE"}],"title":"运动营养科学"},{"id":"others","items":[{"summary":"Adobe 预计美国网一线上消费 152–156 亿美元创纪录，AI 驱动的零售网站流量同比增长 88%，AI 渠道转化率比去年高 68%。","title":"网一 Adobe 口径：预计 152–156 亿美元创纪录，AI 带来流量涨 88%","url":"https://www.reflector.com/news/national/cyber-monday-on-track-to-set-online-spending-record-as-shoppers-try-to-snag-more/article_6a3288c7-6058-5cc3-ba21-e4b4d6fd0286.html"},{"summary":"亚马逊美加站假日促销资格收紧，Prime 专享价须不高于近 60 天最低价、且比近 30 天最低再降至少 5%，提报前须先核对两个窗口的最低价。","title":"亚马逊美加站假日促销资格收紧：Prime 专享价须不高于近 60 天最低价、且比近 30 天最低再降至少 5%","url":"https://mjzj.com/article/g5x5cjb0ia68"},{"summary":"亚马逊加拿大站上线 Alexa for Shopping 对话式购物助手，免费、无需 Echo 设备，可查 30/60/365 天价格史、语音加购。","title":"亚马逊加拿大站上线 Alexa for Shopping：免费、免 Echo，可查 30/60/365 天价格史、语音加购","url":"https://mjzj.com/article/g5x5cjb0ia68"},{"summary":"Attia 对谈 Ronald Razmi 拆解 AI 进医疗的 adoption 难题：报销、激励与旧系统三道墙比算法本身更难翻，患者对人类医生的信任仍在 80% 以上。","title":"Attia #417：AI 进医疗为什么这么难——报销、激励、旧系统三道墙","url":"https://peterattiamd.com/ronaldrazmi/"},{"summary":"Huberman 对谈 Larry Cahill 拆解男女对同一事件记忆不同的机制，雌激素、睾酮等激素与压力会改变什么被记住、记得多牢。","title":"Huberman 新集：男女记忆差异——同样的事，记得不一样","url":"https://www.youtube.com/watch?v=MqVTEJSLqr0"}],"title":"其他精选"}],"updated":"2026-12-01T12:15:00+08:00","version":1}
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "updated": "2026-12-02T12:16:21+08:00",
+  "sections": [
+    {
+      "id": "ai",
+      "title": "AI 前沿科技",
+      "items": [
+        {
+          "title": "Anthropic 12 月 1 日正式发布四篇格密码论文：对今天系统无实际影响，但结构化格长期信心下调",
+          "summary": "四篇论文与 Lean 形式化证明确认新量子算法在真实密钥尺寸下仍慢于现有攻击，对今天的系统没有实际影响，但 Anthropic 下调了对结构化格长期安全性的信心。",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
+        },
+        {
+          "title": "空芯光纤：光改走空气，快约 50%，AI 数据中心已经开始用",
+          "summary": "Asianometry 新片讲空芯光纤衰减打穿实心光纤 0.14 dB/公里的地板、速度快约 50%，AI 数据中心已开始用它连 GPU 集群，但价格约为常规光纤五倍。",
+          "url": "https://www.youtube.com/watch?v=g6mOO3D9Mkc"
+        }
+      ]
+    },
+    {
+      "id": "x",
+      "title": "推特热议",
+      "items": [
+        {
+          "title": "ChatGPT 四周年，Altman 谈超级智能设限",
+          "summary": "Altman 发帖纪念 ChatGPT 四周年，称未来四年须设限、让人保持对未来的控制；同日 Anthropic 宣布推迟下一代模型预训练。",
+          "url": "https://x.com/sama/status/2127481816756216165"
+        },
+        {
+          "title": "Codex 全球额度重置今早生效",
+          "summary": "OpenAI 的 Tibo 预告全球额度重置，中文区付费用户都在等充值；流传的“GPT-6.5 Nova 要来了”只是 X 上的传闻和未经证实的图表。",
+          "url": "https://x.com/thsottiaux/status/2127647342405054646"
+        },
+        {
+          "title": "Cursor 正式更名 Grok Build",
+          "summary": "马斯克把 Cursor 并入 Grok 体系、整合 AI 编程入口，开发者圈在争论改名是提速还是品牌降级。",
+          "url": "https://x.com/search?q=Cursor%20%E6%9B%B4%E5%90%8D%20Grok%20Build&f=live"
+        },
+        {
+          "title": "iPhone Duo 传小幅减产",
+          "summary": "发售一个多月后从加价抢购到降价促销，售后从免费换新改为优先维修，中国全年销量预测从 150–200 万下调到 80–100 万。",
+          "url": "https://x.com/search?q=iPhone%20Duo%20%E5%87%8F%E4%BA%A7&f=live"
+        },
+        {
+          "title": "中餐申遗成功",
+          "summary": "12 月 1 日在厦门的联合国教科文组织第 21 届非遗大会上，“中餐”正式列入人类非物质文化遗产代表作名录。",
+          "url": "https://x.com/search?q=%E4%B8%AD%E9%A4%90%20%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F&f=live"
+        },
+        {
+          "title": "高德地图从 App Store 下架近 6 小时后重返",
+          "summary": "12 月 1 日用户发现搜不到高德、已安装的也提示无法更新，后恢复，说法是苹果审核机制调整所致，不是产品本身问题。",
+          "url": "https://x.com/search?q=%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%20App%20Store%20%E4%B8%8B%E6%9E%B6&f=live"
+        },
+        {
+          "title": "2026 中国企业 500 强榜单出炉",
+          "summary": "国家电网蝉联榜首，京东是前十里唯一民营企业。",
+          "url": "https://x.com/search?q=%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A500%E5%BC%BA%202026&f=live"
+        },
+        {
+          "title": "韩国“满分状元”作弊全过程曝光",
+          "summary": "微型摄像头拍题、生成式 AI 解题，衣服上还有微型显示屏看答案。",
+          "url": "https://x.com/search?q=%E9%9F%A9%E5%9B%BD%20%E9%AB%98%E8%80%83%E7%8A%B6%E5%85%83%20%E4%BD%9C%E5%BC%8A%20AI&f=live"
+        },
+        {
+          "title": "阿里 Qwen4-Max",
+          "summary": "高强度推理模式下词元用量减 35%，单任务平均成本降近六成，API 提速不涨价，头部模型继续拼成本和效率。",
+          "url": "https://x.com/search?q=Qwen4-Max&f=live"
+        },
+        {
+          "title": "OpenAI 推出 GPT-6 Cyber",
+          "summary": "据一财 AI 进化速递，网络安全评级为“关键”级。",
+          "url": "https://x.com/search?q=GPT-6%20Cyber&f=live"
+        },
+        {
+          "title": "Altman 谈超级智能设限",
+          "summary": "必须给超级智能相对人类的聪明程度设上限，再随安全信心与人类能力增长逐步放宽，“我们宁愿永远不构建超级智能，也不愿以牺牲人类对自身未来控制权的方式构建它”。",
+          "url": "https://x.com/sama/status/2127475421830852976"
+        },
+        {
+          "title": "Tibo 玩笑问“要不要把 Codex 改名叫 Cursor”",
+          "summary": "在 Cursor 更名 Grok Build 的同一天发帖，4939 赞、1293 条回复，评论区一片玩梗。",
+          "url": "https://x.com/thsottiaux/status/2127632122823549130"
+        },
+        {
+          "title": "Peter Steinberger 质疑 Cursor 改名 Grok Build",
+          "summary": "Grok 在他印象里是低 guardrails、不正经 NSFW 动漫 Annie 的品牌，不是严肃的企业级产品，改名令人困惑。",
+          "url": "https://x.com/steipete/status/2127518604203864384"
+        },
+        {
+          "title": "Claude Projects 上线 Team / Enterprise 测试版",
+          "summary": "给 Claude 一项大任务（如答 RFP、代码迁移），它会拆成多个线程并行跑。",
+          "url": "https://x.com/claudeai/status/2127510153205608636"
+        },
+        {
+          "title": "Dan Shipper：前沿 AI 写作已过关键点",
+          "summary": "前沿 AI 的写作输出最近过了关键点，已经好到能当职业写手用；Every 的 Laura 整理了顶级网络写手的最佳实践。",
+          "url": "https://x.com/danshipper/status/2127477880775164332"
+        },
+        {
+          "title": "Peter Yang：为 agent 写内容和为人写是两回事",
+          "summary": "关于 newsletter“已死”的讨论大多只说“写更好的内容”，但根本转变是 agent 很快会比人消费更多内容。",
+          "url": "https://x.com/petergyang/status/2127542229313196080"
+        },
+        {
+          "title": "Latent Space 新一期：《Your Brain Is Not RAM》",
+          "summary": "Google Research 的 Viren Jain 聊大脑的“湿件”——人格藏在物理结构里，不在电活动里。",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "国际新闻",
+      "items": [
+        {
+          "title": "“股神”巴菲特逝世，享年 96 岁",
+          "summary": "伯克希尔·哈撒韦 12 月 1 日宣布，传奇投资人、前 CEO 沃伦·巴菲特去世，享年 96 岁，市场普遍认为交接平稳。",
+          "url": "https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/"
+        },
+        {
+          "title": "黄仁勋赴国会作证，否认向疑似中国间谍泄露英伟达机密",
+          "summary": "英伟达 CEO 黄仁勋 12 月 1 日出席众议院闭门听证，承认“犯了严重的个人错误”，但否认泄露敏感信息，12 月 3 日还将出席参议院银行委员会的公开听证会。",
+          "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168"
+        },
+        {
+          "title": "金正恩与习近平在北京举行会谈，承诺深化朝中战略关系",
+          "summary": "金正恩 12 月 1 日乘专列抵达北京展开首次对华国事访问，称把朝中关系发展为战略关系是朝鲜外交的首要战略任务。",
+          "url": "https://www.reuters.com/world/china/kim-tells-chinas-xi-north-koreas-primary-strategic-task-is-boosting-their-ties-2026-12-01/"
+        },
+        {
+          "title": "爱沙尼亚关闭对俄陆路边境，俄军大规模空袭基辅致至少 5 人死亡",
+          "summary": "爱沙尼亚 12 月 1 日晚起关闭全部对俄陆路口岸至少六个月，几乎同时俄军日间大规模导弹袭击基辅致至少 5 人死亡、数十人受伤。",
+          "url": "https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility/"
+        },
+        {
+          "title": "杜特尔特在国际刑事法院开庭，对反人类罪指控不认罪",
+          "summary": "菲律宾前总统杜特尔特 11 月 30 日在海牙国际刑事法院出庭，对三项反人类罪指控表示不认罪，审理预计持续数年。",
+          "url": "https://www.cnn.com/2026/11/30/asia/philippines-duterte-icc-intl-hnk?cid=external-feeds_iluminar_meta"
+        },
+        {
+          "title": "OpenAI 今年现金消耗将达 450 亿美元，远超年初预期",
+          "summary": "据 The Information 报道，OpenAI 全年现金消耗将达 450 亿美元，比 2 月预测高约 80%，2027 年预计再烧 400 亿美元。",
+          "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/"
+        },
+        {
+          "title": "印度下院通过议会扩员法案，莫迪赢得关键胜利",
+          "summary": "印度人民院 12 月 1 日以 363 票对 166 票通过修宪法案，将下院席位从 543 席增至 850 席，并引入 33% 的女性席位保留。",
+          "url": "https://www.thetimes.com/world/asia/article/india-parliament-lok-sabha-election-ddlnnzndl"
+        },
+        {
+          "title": "欧元区 11 月通胀回落至 3.7%，欧央行 12 月仍大概率加息",
+          "summary": "欧盟统计局 12 月 1 日公布欧元区 11 月通胀率从 10 月的 4.0% 回落至 3.7%，市场预计欧央行 12 月 17 日将进行今年第三次加息。",
+          "url": "https://www.sharecast.com/news/international-economic/eurozone-inflation-cools-further-but-december-ecb-hike-still-expected--24334312.html"
+        },
+        {
+          "title": "福特宣布 2028 年中结束德国整车生产，百年造车史终结",
+          "summary": "福特 12 月 1 日宣布将于 2028 年 6 月停止德国科隆工厂的整车生产，影响约 2300 个岗位，并计提最高 22 亿美元的一次性费用。",
+          "url": "https://www.reuters.com/business/henry-ford-laid-its-foundation-stone-now-german-plant-is-closing-2026-12-01/"
+        },
+        {
+          "title": "厄尔尼诺干旱席卷太平洋岛国，非洲之角饥荒风险上升",
+          "summary": "本轮厄尔尼诺已发展为有记录以来最强的一次，斐济、汤加、巴布亚新几内亚已宣布进入国家紧急状态，非洲之角四国可能同时陷入饥荒。",
+          "url": "https://www.reuters.com/business/environment/pacific-islands-drought-deepens-el-nino-pushes-island-communities-brink-2026-12-02/"
+        },
+        {
+          "title": "委内瑞拉代总统宣布 12 月特赦抗议参与者",
+          "summary": "委内瑞拉代总统罗德里格斯 12 月 1 日宣布将于 12 月内特赦因参与反对派抗议而入狱的人员，但未说明具体人数、日期与适用标准。",
+          "url": "https://dailyfoxnews.com/news/86930/venezuela-s-delcy-rodriguez-announces-december-pardons-for-protestors"
+        },
+        {
+          "title": "台湾地方选举：民进党席位翻倍，核能公投通过",
+          "summary": "11 月 28 日台湾地方选举中民进党赢得 10 席、较 2022 年翻倍，同日举行的核能公投亦获通过，要求政府恢复使用核能。",
+          "url": "https://understandingwar.org/research/china-taiwan/china-taiwan-update-december-1-2026/"
+        },
+        {
+          "title": "中国如何绕过 AI 芯片禁令：走私、租赁与囤货",
+          "summary": "《卫报》与《经济学人》剖析中国获取禁运 AI 芯片的渠道，研究发现中国六个领先 AI 模型存在使用被禁运的英伟达 Blackwell 芯片训练的痕迹。",
+          "url": "https://www.reuters.com/commentary/breakingviews/china-may-learn-embrace-its-forced-nvidia-detox-2026-12-01/"
+        },
+        {
+          "title": "英国影星迈克尔·凯恩逝世，享年 93 岁",
+          "summary": "英国传奇演员迈克尔·凯恩 12 月 1 日在家中安详去世，享年 93 岁，职业生涯横跨七十年、参演近 200 部电影。",
+          "url": "https://www.reuters.com/world/uk/british-film-actor-michael-caine-dies-93-independent-reports-2026-12-01/"
+        },
+        {
+          "title": "舒默连任参议院民主党领袖，建制派顶住进步派挑战",
+          "summary": "参议院民主党人 12 月 1 日以 38 票对 12 票连任查克·舒默为党团领袖，击败进步派挑战者克里斯·范霍伦。",
+          "url": "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-senate-democrats-leadership-elections?cid=external-feeds_iluminar_meta"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "运动营养科学",
+      "items": [
+        {
+          "title": "减脂期多吃蛋白，肌肉多保住、脂肪多减掉",
+          "summary": "33 项随机试验、2135 人的荟萃分析显示，高蛋白组比普通蛋白组多保留 0.26kg 瘦体重、多减 0.69kg 脂肪，配合运动时多保留的瘦体重扩大到 0.49kg。",
+          "url": "https://www.blastfitness.com/does-protein-help-you-lose-weight-without-exercise/"
+        },
+        {
+          "title": "减脂同时长肌肉可行，但幅度有限、条件很具体",
+          "summary": "综述指出渐进抗阻训练加足量蛋白是最一致的重组策略，效果在未训练者和体脂较高者身上最大，有训练经验或偏瘦者身上幅度很小。",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757920/"
+        },
+        {
+          "title": "HMB 配方在减重期多保住了约 1.3kg 肌肉",
+          "summary": "102 人 12 周试验显示含 HMB 的营养配方组多保留约 1.3kg 骨骼肌，但这是原料商 TSI Group 的新闻稿、未见同行评审发表，须谨慎看待。",
+          "url": "https://tsigroupltd.com/hmb-muscle-health-weight-loss-research/"
+        },
+        {
+          "title": "吃饱了再练，训练中再补蛋白没有额外增肌收益",
+          "summary": "17 人 8 周试验显示，练前 1.5–2 小时已吃过饭的前提下，训练中补蛋白与只喝等热量碳水相比，瘦体重、力量与肌纤维横截面积均无显著差异。",
+          "url": "https://www.mdpi.com/2072-6643/18/14/2307"
+        },
+        {
+          "title": "Sigma #629：饮食能延缓认知衰退吗？",
+          "summary": "Sigma 新集拆解 MIND 饮食、B 族维生素与认知衰退的证据，指出流行病学与干预试验之间存在证据落差，饮食最多是“改变风险”而非“保证不得病”。",
+          "url": "https://podcasts.apple.com/us/podcast/sigma-nutrition-radio/id857888327"
+        }
+      ]
+    },
+    {
+      "id": "others",
+      "title": "其他精选",
+      "items": [
+        {
+          "title": "网一最终数出炉：156 亿美元创纪录，AI 流量同比涨 91%",
+          "summary": "Adobe 公布美国网一线上消费 156 亿美元、同比增长 9.5%，AI 驱动的零售网站流量同比增长 91%，先买后付单日 11 亿美元创纪录。",
+          "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record.html"
+        },
+        {
+          "title": "TikTok Shop 2026 年 GMV 预计 1235 亿美元、接近翻倍",
+          "summary": "第三方预测 TikTok Shop 2026 年全球 GMV 达 1235 亿美元、接近 2025 年的两倍，美区 141.9 亿美元、美护占 22.5%。",
+          "url": "https://retailnews.asia/tiktok-shop-tracks-toward-123-5-billion-in-global-gmv"
+        },
+        {
+          "title": "亚马逊美国站 W-8 税表集中到期：12 月 30 日前须更新",
+          "summary": "大量卖家后台出现税务合规提示，2023 年提交的 W-8 表格本轮集中到期，逾期可能冻结回款、面临最高 30% 的预扣税。",
+          "url": "https://www.amz123.com/zb/20261127"
+        },
+        {
+          "title": "Hormozi Ep. 1018：卡在“无聊的中段”怎么办",
+          "summary": "Hormozi 新集合辑讲行动量、死磕一项技能、熬过无聊的中段、每天攒小胜，正对入职后零立项、每天循环市调分析比价的中段状态。",
+          "url": "https://podcasts.apple.com/gb/podcast/if-you-feel-stuck-in-the-middle-please-listen-to-this-ep-1018/id1254720112?i=1000805018608"
+        }
+      ]
+    }
+  ],
+  "podcast": {
+    "audio_url": "",
+    "duration": "13分55秒",
+    "title": "晨间充电站（2026-12-01）"
+  }
+}
