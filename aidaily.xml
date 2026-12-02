@@ -20,7 +20,18 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <itunes:category text="Technology" />
-    <lastBuildDate>Tue, 01 Dec 2026 03:35:38 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:35:10 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-02 AI 晨报快递</title>
+      <description><![CDATA[<p>今天的主轴很清楚：安全与密码学议题从理论走向实战层级，值得所有做基础设施与部署的工程师认真看待。Anthropic 用 Claude 发现 ML-KEM、ML-DSA 格基密码学标准的理论弱点，密码学界呼吁加速演算法多元化；同时 React2Shell 漏洞被 AI 自动化攻击利用，三分钟扫一次 CT 日志窃走五万组 Anthropic、OpenAI、AWS 凭证，使用 Next.js Server Actions 的团队要立刻检查修补状态。</p><p><b>今日重点：</b><br>• <b>Voxtral Transcribe 3：Mistral AI 开源语音辨识与说话者分离模型</b> (Mistral AI News): Voxtral Transcribe 3 支援53种语言，迷你版每分钟0.003美元，适合做多语音转录生产部署。<br>• <b>CellGemma：Google DeepMind 开源生物学基础模型，预测细胞对药物反应</b> (Google DeepMind Blog): CellGemma 仅Gemma 4 E4B大小却多抓近50%生物讯号，单GPU工作站可跑大规模药物反应虚拟筛选。<br>• <b>React2Shell 漏洞遭 AI 自动化攻击利用，窃取超过 5 万组凭证</b> (iThome): React2Shell漏洞遭AI每3分钟自动扫描攻击，已窃逾5万组含Anthropic、OpenAI、AWS凭证，用Next.js Server Actions要立即修补。<br>• <b>Anthropic 揭露后量子密码学标准潜在弱点，促请加速演算法多元化</b> (iThome): Anthropic用Claude发现ML-KEM/ML-DSA格基密码学理论弱点，虽现行标准仍安全，密码系统设计者应评估混合架构。<br>• <b>IBM 开源 Granite 文件处理模型，简化 RAG 应用程式流程</b> (iThome): IBM开源Granite文件模型可直接处理页面影像免OCR，做RAG或文件智能应用可直接接入减少前处理环节。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-02.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-02-audio</guid>
+      <pubDate>Wed, 02 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-02.mp3" length="2381568" type="audio/mpeg" />
+      <itunes:duration>2:29</itunes:duration>
+      <itunes:summary><![CDATA[今天的主轴很清楚：安全与密码学议题从理论走向实战层级，值得所有做基础设施与部署的工程师认真看待。Anthropic 用 Claude 发现 ML-KEM、ML-DSA 格基密码学标准的理论弱点，密码学界呼吁加速演算法多元化；同时 React2Shell 漏洞被 AI 自动化攻击利用，三分钟扫一次 CT 日志窃走五万组 Anthropic、OpenAI、AWS 凭证，使用 Next.js Server Actions 的团队要立刻检查修补状态。]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-01 AI 晨报快递</title>
       <description><![CDATA[<p>今天最重要的讯号是大模型基础设施的扩展效率问题正被认真解决——Google 在 Ironwood TPU 上把 DeepSeek-V3 规模的 MoE 训练从 2048 扩到 8192 晶片，八周内吞吐量提升到 1.8 倍，对大规模集群训练 MoE 的团队是硬核参考。第二条主线是多模态与边缘部署持续成熟：Mistral 开源的 Clipstral 统一图片、影片、多语言文字嵌入，IBM 的 Granite Docling V2 把文件转结构化资料做到单 GPU 18 页/秒，加上 Liquid AI 的 LFM3-1.7B 在手机上跑出 80 tokens/秒，显示「轻量化+可部署」正取代单纯堆参数。</p><p><b>今日重点：</b><br>• <b>Mistral 推出多模态嵌入模型 Clipstral</b> (Mistral AI News): Mistral 开源 1.2B 多模态嵌入模型 Clipstral，统一图像影片文本嵌入空间，Apache 2.0 可直接拿来做 RAG 与多模态检索。<br>• <b>Ironwood TPU 上的 MoE 模型训练基准：扩展至 8192 晶片</b> (Google AI Developers Blog): Google 在 Ironwood TPU 8192 晶片上跑 DeepSeek-V3 级 MoE 预训练，八周内吞吐量提升 1.56–1.82 倍，可参考其 FP8 与核心优化方案。<br>• <b>Granite Docling V2：用于端到端文件转换的紧凑视觉语言模型</b> (Hugging Face Blog): IBM 开源 Granite Docling V2（500M/2B），500M 版单 GPU 达 18.49 页/秒，适合大量文件转结构化资料做 RAG。<br>• <b>AI 模型「遗忘」可靠吗？对抗性测试揭露遗忘缺陷</b> (Microsoft Research): Microsoft 测出六种主流机器遗忘法在对抗提示下仍泄露 72.8%–84.3% 目标资讯，做模型合规与隐私删除的团队要重新评估验证方式。<br>• <b>GitHub Copilot 程式码审查：多个代理胜于盲点</b> (GitHub Blog (AI &amp; ML)): GitHub Copilot 用多个小型审查器组合取代单一强模型，三个 60% 命中率审查器组合后达 94%，同成本下抓出更多缺陷。</p>]]></description>
@@ -305,17 +316,6 @@
       <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-03.mp3" length="2572800" type="audio/mpeg" />
       <itunes:duration>2:41</itunes:duration>
       <itunes:summary><![CDATA[真正值得放第一的是四大厂（Google、OpenAI、微软、Anthropic）联手定出的 AI 训练偏好标准，透过 robots.txt 的 `__usage_ai-training` 标记统一授权规则，这对所有经营内容网站、未来可能被抓去训练模型的团队是结构性改变，Anthropic 已开跑、OpenAI 数月内跟上。第二条主线是模型与基础设施的持续迭代：Google 端出 Gemini 4 Argon／Carbon 与 Genie 4 互动模拟，OpenAI 则把 ChatGPT、Work]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-02 AI 晨报快递</title>
-      <description><![CDATA[<p>推理层的部署优化是今天真正的主线：NVIDIA 将 DeepSeek-V4.1-Flash 做 NVFP4 量化，475GB 砍到400GB 且六项基准几乎零损失；llama.cpp 连发两版补齐 OpenCL 量化格式与 SYCL 后端，强化 Adreno GPU、Qualcomm 行动端相容性；vLLM 也同步推出新版本。这说明大模型能否落地，现在拼的是量化与推理后端的工程细节，而非单纯比参数量。第二条主线是 Agent 协作与工具链标准化，GitHub Copilot Fusion 把多模型自动组合做成产品功能，加上多篇文章谈多代理协调、自主研究代理与指令输入分离等工程实践，显示 agent 开发正从「能跑」进入「可控、可调试」阶段。</p><p><b>今日重点：</b><br>• <b>vLLM v0.33.0 发布</b> (vLLM Releases): <br>• <b>llama.cpp b12032：SYCL 后端改进</b> (llama.cpp Releases): <br>• <b>llama.cpp b12031：OpenCL 量化支援扩展</b> (llama.cpp Releases): <br>• <b>HPE 宣布网路平台整合时程：透过 AI 驱动自动驾驶网路</b> (iThome): <br>• <b>GitHub Copilot Fusion 正式推出：多模型自适应选择提升开发效率</b> (Publickey): </p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-02.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-02-audio</guid>
-      <pubDate>Mon, 02 Nov 2026 03:30:03 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-02.mp3" length="1760640" type="audio/mpeg" />
-      <itunes:duration>1:50</itunes:duration>
-      <itunes:summary><![CDATA[推理层的部署优化是今天真正的主线：NVIDIA 将 DeepSeek-V4.1-Flash 做 NVFP4 量化，475GB 砍到400GB 且六项基准几乎零损失；llama.cpp 连发两版补齐 OpenCL 量化格式与 SYCL 后端，强化 Adreno GPU、Qualcomm 行动端相容性；vLLM 也同步推出新版本。这说明大模型能否落地，现在拼的是量化与推理后端的工程细节，而非单纯比参数量。第二条主线是 Agent 协作与工具链标准化，GitHub Copilot Fusion 把多模]]></itunes:summary>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
