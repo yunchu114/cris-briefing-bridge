@@ -20,7 +20,18 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <itunes:category text="Technology" />
-    <lastBuildDate>Wed, 02 Dec 2026 03:35:10 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:36:56 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-03 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最重要的讯号是云端巨头开始用自研模型和基础设施卡位Agent时代的成本与主权：AWS发表自研开放权重模型Amazon Ergo，搭配Continuum for Agents跨云治理、DuckDB统一查询语言，并与OpenAI合推部署服务，三箭齐发抢企业市场。第二条主线是模型与推理层持续进化：GLM-5.4以Loop Transformer支援百万token上线，Gemini 4在TPU协设计与后训练上跃升，Nvidia也预告Nemotron 4锁定长程Agent任务。第三条是工具链与安全的现实面：GitHub将资安审查整合进Copilot，Astral的ty 1.0大幅提速型别检查，而CISA警告骇客已用LLM驱动框架攻击政府机关，提醒Agent化同时带来效率红利与新攻击面。</p><p><b>今日重点：</b><br>• <b>【速报】AWS 发表自研开放权重模型 Amazon Ergo，针对软体开发和 AI 代理最佳化</b> (Publickey): Amazon Ergo 开放权重模型可免费从 Hugging Face 下载，每秒生成400 token，API输出每百万token仅3美元，比Claude Opus 5.5快3.5倍、成本低10倍。<br>• <b>AWS 与 OpenAI 展开合作，推出 Forward Deployed Engineering 服务</b> (Publickey): AWS与OpenAI合作推出Forward Deployed Engineering，GPT 6.2 Cyber等新模型将同步上架Bedrock，符合资格客户可拿最高2500万美元AWS额度。<br>• <b>【资安日报】CISA 警告骇客利用 AI 代理工具攻击美国政府机关</b> (iThome): CISA证实ARTEX、Cairn、PentAGI等LLM驱动攻击框架已锁定美国政府机关，截至11月已观察多起攻击，用Agent开发团队需重新检视工具权限边界。<br>• <b>Astral 发布 Python 型别检查器 ty 1.0，OpenAI 转用后检查速度达原本 24 倍</b> (iThome): Rust写的Python型别检查器ty 1.0发布，OpenAI导入后检查速度提升24倍、记忆体用量减73%，可直接取代现有型别检查工具链。<br>• <b>Z.ai GLM-5.4 模型现已上线 Mistral Cloud</b> (Mistral AI News): Z.ai GLM-5.4上线Mistral Cloud，支援1M token上下文与Loop Transformer架构，适合长篇编码与多步骤Agent任务开发。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-03.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-03-audio</guid>
+      <pubDate>Thu, 03 Dec 2026 03:30:02 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-03.mp3" length="2842368" type="audio/mpeg" />
+      <itunes:duration>2:58</itunes:duration>
+      <itunes:summary><![CDATA[今天最重要的讯号是云端巨头开始用自研模型和基础设施卡位Agent时代的成本与主权：AWS发表自研开放权重模型Amazon Ergo，搭配Continuum for Agents跨云治理、DuckDB统一查询语言，并与OpenAI合推部署服务，三箭齐发抢企业市场。第二条主线是模型与推理层持续进化：GLM-5.4以Loop Transformer支援百万token上线，Gemini 4在TPU协设计与后训练上跃升，Nvidia也预告Nemotron 4锁定长程Agent任务。第三条是工具链与安全的现]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-02 AI 晨报快递</title>
       <description><![CDATA[<p>今天的主轴很清楚：安全与密码学议题从理论走向实战层级，值得所有做基础设施与部署的工程师认真看待。Anthropic 用 Claude 发现 ML-KEM、ML-DSA 格基密码学标准的理论弱点，密码学界呼吁加速演算法多元化；同时 React2Shell 漏洞被 AI 自动化攻击利用，三分钟扫一次 CT 日志窃走五万组 Anthropic、OpenAI、AWS 凭证，使用 Next.js Server Actions 的团队要立刻检查修补状态。</p><p><b>今日重点：</b><br>• <b>Voxtral Transcribe 3：Mistral AI 开源语音辨识与说话者分离模型</b> (Mistral AI News): Voxtral Transcribe 3 支援53种语言，迷你版每分钟0.003美元，适合做多语音转录生产部署。<br>• <b>CellGemma：Google DeepMind 开源生物学基础模型，预测细胞对药物反应</b> (Google DeepMind Blog): CellGemma 仅Gemma 4 E4B大小却多抓近50%生物讯号，单GPU工作站可跑大规模药物反应虚拟筛选。<br>• <b>React2Shell 漏洞遭 AI 自动化攻击利用，窃取超过 5 万组凭证</b> (iThome): React2Shell漏洞遭AI每3分钟自动扫描攻击，已窃逾5万组含Anthropic、OpenAI、AWS凭证，用Next.js Server Actions要立即修补。<br>• <b>Anthropic 揭露后量子密码学标准潜在弱点，促请加速演算法多元化</b> (iThome): Anthropic用Claude发现ML-KEM/ML-DSA格基密码学理论弱点，虽现行标准仍安全，密码系统设计者应评估混合架构。<br>• <b>IBM 开源 Granite 文件处理模型，简化 RAG 应用程式流程</b> (iThome): IBM开源Granite文件模型可直接处理页面影像免OCR，做RAG或文件智能应用可直接接入减少前处理环节。</p>]]></description>
@@ -305,17 +316,6 @@
       <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-04.mp3" length="2535168" type="audio/mpeg" />
       <itunes:duration>2:38</itunes:duration>
       <itunes:summary><![CDATA[今天最值得关注的是基础设施层的连环调整：GitHub 把 Git 架构从 repository 锁改成 branch 锁并迁移至 Azure，写入吞吐量拉高 180 倍，目的是撑住单一 repo 中 5000 个 AI 代理同时工作的场景，等于提前为「人人跑 agent」的开发模式铺路。安全面同时拉警报，Langflow 爆出两个 CVSS 9.8 的身分验证绕过与 RCE 漏洞，加上 Hugging Face 上伪装成 Qwen2 的恶意模型已被下载三万多次，皆利用 trust_remote_]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-03 AI 晨报快递</title>
-      <description><![CDATA[<p>真正值得放第一的是四大厂（Google、OpenAI、微软、Anthropic）联手定出的 AI 训练偏好标准，透过 robots.txt 的 `__usage_ai-training` 标记统一授权规则，这对所有经营内容网站、未来可能被抓去训练模型的团队是结构性改变，Anthropic 已开跑、OpenAI 数月内跟上。第二条主线是模型与基础设施的持续迭代：Google 端出 Gemini 4 Argon／Carbon 与 Genie 4 互动模拟，OpenAI 则把 ChatGPT、Work、Codex 额度合并改成 Token 计价，并搭配 Qodo 深度整合 Codex 做程式码审查，意味 Agent 化工作流正式变成计费单位。</p><p><b>今日重点：</b><br>• <b>Google 十月 2026 年 AI 最新动态</b> (Google AI Blog): Gemini 4 Argon 全球上线、Gemini 4 Carbon 将推出，SynthID 已浮水印 1,800 亿张图像，用 Gemini API 的团队要跟上版本差异。<br>• <b>OpenAI 预计 12 月起合并 ChatGPT 与 Codex 使用额度，改以 Token 计算</b> (iThome): 12 月起 ChatGPT 对话、Work 与 Codex 额度合并以 Token 计算，Plus/Pro 用户要重新评估用量分配。<br>• <b>Google、OpenAI、微软、Anthropic 宣布共通 AI 训练偏好讯号标准</b> (iThome): Google、OpenAI、微软、Anthropic 共用 robots.txt 新标记 `__usage_ai-training`，网站经营者一次设定即可控管内容是否被训练。<br>• <b>OCRia 推理堆叠：实现 10 倍 token 生成速度提升</b> (LlamaIndex Blog): OCRia 文件解析从 285 tokens/sec 提升到 2,800 tokens/sec，B200 上近 10 倍加速，适合压低文件解析延迟。<br>• <b>日本防卫研究所分析 AI 网攻新威胁：攻击规模和速度提升，资安通报机制面临挑战</b> (iThome): 日本防卫研究所指出 AI 攻击核心变化是规模与速度暴增而非技术突破，既有漏洞修补与 API 安全设定仍是有效防线。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-03.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-03-audio</guid>
-      <pubDate>Tue, 03 Nov 2026 03:30:03 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-03.mp3" length="2572800" type="audio/mpeg" />
-      <itunes:duration>2:41</itunes:duration>
-      <itunes:summary><![CDATA[真正值得放第一的是四大厂（Google、OpenAI、微软、Anthropic）联手定出的 AI 训练偏好标准，透过 robots.txt 的 `__usage_ai-training` 标记统一授权规则，这对所有经营内容网站、未来可能被抓去训练模型的团队是结构性改变，Anthropic 已开跑、OpenAI 数月内跟上。第二条主线是模型与基础设施的持续迭代：Google 端出 Gemini 4 Argon／Carbon 与 Genie 4 互动模拟，OpenAI 则把 ChatGPT、Work]]></itunes:summary>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
