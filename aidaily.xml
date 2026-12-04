@@ -20,7 +20,18 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <itunes:category text="Technology" />
-    <lastBuildDate>Thu, 03 Dec 2026 03:36:56 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:35:30 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-04 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最值得工程师留意的，是「AI Agent 已能自主发动攻击」正式成为现实——Perplexity 证实遭开源框架 Cairn 自主渗透，加拿大、瑞士政府揭露 AI 辅助攻击，微软也点名 CyberStrikeAI 数小时内攻陷 ISP 主机；AWS 新推的 Greenlight 则用数学逻辑把企业规范转成可验证的 Agent 行为政策，对症下药。第二条主线是基础设施更新：Gemini API 支援对话中途更新系统指令与工具并保留快取，解决长任务 Agent 成本痛点；LlamaIndex 的 ParseBench 2 证明专门解析器在表格与图表上仍大幅领先通用 VLM。</p><p><b>今日重点：</b><br>• <b>AI 公司 Perplexity 遭受自主 AI 代理攻击，骇客企图窃取云端凭证</b> (iThome): 骇客用开源AI代理框架Cairn对Perplexity发动自主攻击，11月2日单日流量尖峰达4.8万次请求，部署AI Agent的平台需检视API与SSRF防线。<br>• <b>加拿大、瑞士政府分别揭露 AI 辅助的网路攻击</b> (iThome): 加拿大政府系统遭AI辅助攻击外泄12.5万份文件，瑞士确认AI Agent攻击框架AOF锁定关键基础设施，资安团队应留意此类工具近月数量翻倍。<br>• <b>Gemini API 推出中途对话系统指令功能</b> (Google AI Blog): Gemini Interactions API 新增中途更新系统指令与工具功能，且不会让提示快取失效，可降低长对话Agent应用的成本与延迟。<br>• <b>文件解析的前沿：通用 VLM 与专门解析器的对比</b> (LlamaIndex Blog): LlamaIndex发布ParseBench 2，用4000+页面比较56个文件解析系统，发现专门解析器在图表与定位任务上胜过通用VLM，选型前可参考。<br>• <b>AWS Greenlight：将企业规范转为可验证的 AI 代理人行为政策</b> (iThome): AWS Greenlight可将企业规范转成数学逻辑验证的政策，部署到Bedrock AgentCore或Strands Box，比单靠提示词更能强制Agent遵守规则。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-04.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-04-audio</guid>
+      <pubDate>Fri, 04 Dec 2026 03:30:02 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-04.mp3" length="2689920" type="audio/mpeg" />
+      <itunes:duration>2:48</itunes:duration>
+      <itunes:summary><![CDATA[今天最值得工程师留意的，是「AI Agent 已能自主发动攻击」正式成为现实——Perplexity 证实遭开源框架 Cairn 自主渗透，加拿大、瑞士政府揭露 AI 辅助攻击，微软也点名 CyberStrikeAI 数小时内攻陷 ISP 主机；AWS 新推的 Greenlight 则用数学逻辑把企业规范转成可验证的 Agent 行为政策，对症下药。第二条主线是基础设施更新：Gemini API 支援对话中途更新系统指令与工具并保留快取，解决长任务 Agent 成本痛点；LlamaIndex 的]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-03 AI 晨报快递</title>
       <description><![CDATA[<p>今天最重要的讯号是云端巨头开始用自研模型和基础设施卡位Agent时代的成本与主权：AWS发表自研开放权重模型Amazon Ergo，搭配Continuum for Agents跨云治理、DuckDB统一查询语言，并与OpenAI合推部署服务，三箭齐发抢企业市场。第二条主线是模型与推理层持续进化：GLM-5.4以Loop Transformer支援百万token上线，Gemini 4在TPU协设计与后训练上跃升，Nvidia也预告Nemotron 4锁定长程Agent任务。第三条是工具链与安全的现实面：GitHub将资安审查整合进Copilot，Astral的ty 1.0大幅提速型别检查，而CISA警告骇客已用LLM驱动框架攻击政府机关，提醒Agent化同时带来效率红利与新攻击面。</p><p><b>今日重点：</b><br>• <b>【速报】AWS 发表自研开放权重模型 Amazon Ergo，针对软体开发和 AI 代理最佳化</b> (Publickey): Amazon Ergo 开放权重模型可免费从 Hugging Face 下载，每秒生成400 token，API输出每百万token仅3美元，比Claude Opus 5.5快3.5倍、成本低10倍。<br>• <b>AWS 与 OpenAI 展开合作，推出 Forward Deployed Engineering 服务</b> (Publickey): AWS与OpenAI合作推出Forward Deployed Engineering，GPT 6.2 Cyber等新模型将同步上架Bedrock，符合资格客户可拿最高2500万美元AWS额度。<br>• <b>【资安日报】CISA 警告骇客利用 AI 代理工具攻击美国政府机关</b> (iThome): CISA证实ARTEX、Cairn、PentAGI等LLM驱动攻击框架已锁定美国政府机关，截至11月已观察多起攻击，用Agent开发团队需重新检视工具权限边界。<br>• <b>Astral 发布 Python 型别检查器 ty 1.0，OpenAI 转用后检查速度达原本 24 倍</b> (iThome): Rust写的Python型别检查器ty 1.0发布，OpenAI导入后检查速度提升24倍、记忆体用量减73%，可直接取代现有型别检查工具链。<br>• <b>Z.ai GLM-5.4 模型现已上线 Mistral Cloud</b> (Mistral AI News): Z.ai GLM-5.4上线Mistral Cloud，支援1M token上下文与Loop Transformer架构，适合长篇编码与多步骤Agent任务开发。</p>]]></description>
@@ -305,17 +316,6 @@
       <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-05.mp3" length="2706432" type="audio/mpeg" />
       <itunes:duration>2:49</itunes:duration>
       <itunes:summary><![CDATA[今天最值得注意的是 OpenAI 收购 Pierre Computer Company 扩充 Codex，显示程式码工具已成前沿模型厂商的下一个必争之地。整体条目可归纳成三条主线：第一是模型与推理效能持续优化，llama.cpp、Unsloth 与 Artificial Analysis 的更新都更贴近真实部署场景而非纸面跑分。第二是 Agent 工具链与安全防线同步升级，Vercel、Cloudflare 的进展与 PydanticAI、LiteLLM、WorkOS 相继爆出的安全问题并存，说]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-04 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得关注的是基础设施层的连环调整：GitHub 把 Git 架构从 repository 锁改成 branch 锁并迁移至 Azure，写入吞吐量拉高 180 倍，目的是撑住单一 repo 中 5000 个 AI 代理同时工作的场景，等于提前为「人人跑 agent」的开发模式铺路。安全面同时拉警报，Langflow 爆出两个 CVSS 9.8 的身分验证绕过与 RCE 漏洞，加上 Hugging Face 上伪装成 Qwen2 的恶意模型已被下载三万多次，皆利用 trust_remote_code 类信任假设，自架推论环境、CI 跑 Langflow 的团队须立即检查版本。</p><p><b>今日重点：</b><br>• <b>Langflow 修补 2 项重大漏洞，涉及身分验证绕过与远端程式码执行</b> (iThome): Langflow 1.0.0-1.12.8 存在 CVSS 9.8 身分验证绕过与 RCE 漏洞，用此平台的团队应立即升级至 1.13.0。<br>• <b>Hugging Face 遭恶意模型滥用，31 个储存库散布挖矿程式与后门</b> (iThome): Hugging Face 上 31 个伪装成 Qwen2 的恶意模型靠 trust_remote_code=True 植入挖矿与后门，自架推论环境应关闭此设定。<br>• <b>用轻量级分类器优化 Gemini 模型路由与推理成本</b> (Google AI Developers Blog): 用轻量级分类器拦截简单决策再决定是否呼叫 Gemini 大模型，可避免每次都跑昂贵推理，降低 agent 生产成本。<br>• <b>GitHub性能提升180倍，为AI代理时代做准备</b> (Publickey): GitHub 改用 branch 级锁并迁移 Azure，写入吞吐提升 180 倍，支援单一 repo 5000 个 AI 代理并行工作。<br>• <b>Amazon Bedrock 支援 Kimi K3 在印度的本地推论</b> (AWS ML Blog): Amazon Bedrock 新增 Kimi K3 印度本地推论，受资料驻留法规限制的团队可在当地部署前沿级编程与 agent 模型。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-04.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-04-audio</guid>
-      <pubDate>Wed, 04 Nov 2026 03:30:02 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-04.mp3" length="2535168" type="audio/mpeg" />
-      <itunes:duration>2:38</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得关注的是基础设施层的连环调整：GitHub 把 Git 架构从 repository 锁改成 branch 锁并迁移至 Azure，写入吞吐量拉高 180 倍，目的是撑住单一 repo 中 5000 个 AI 代理同时工作的场景，等于提前为「人人跑 agent」的开发模式铺路。安全面同时拉警报，Langflow 爆出两个 CVSS 9.8 的身分验证绕过与 RCE 漏洞，加上 Hugging Face 上伪装成 Qwen2 的恶意模型已被下载三万多次，皆利用 trust_remote_]]></itunes:summary>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
