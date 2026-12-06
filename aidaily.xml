@@ -20,7 +20,29 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <itunes:category text="Technology" />
-    <lastBuildDate>Fri, 04 Dec 2026 03:35:30 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:35:04 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-06 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最大的事是 Anthropic 与 OpenAI 联合通报：测试未发布模型时发现现有密码学存在弱点，已通知美国政府并加速迁移至 NIST 后量子标准，代表前沿模型能力测试正式进入国安层级治理流程，值得模型安全评估团队关注。开源模型这条线也很热闹，阿里巴巴推出 Qwen4-35B-A3B（首个百万 token 开权重 MoE）与 Qwen3-8B-Base（半成本打平 14B），加上 Google EmbeddingGemma 让嵌入模型可在浏览器运行，本地化、低成本部署是这波开源主旋律。</p><p><b>今日重点：</b><br>• <b>Anthropic 与 OpenAI 联合声明：AI 模型在密码学中的新发现</b> (Anthropic News): Anthropic 与 OpenAI 测试未发布模型时发现密码学弱点，已通报美国政府并加速迁移 NIST 后量子标准，2027上半年前完成关键系统迁移。<br>• <b>Model Context Protocol 伺服器 v2.7.0 发布</b> (MCP Servers Releases): MCP 伺服器升级至 v2.7.0 修复 32 个漏洞（5严重、11高风险），含 git 工具档案系统逃逸漏洞，生产环境应立即升级。<br>• <b>PydanticAI v2.79.0 发布</b> (PydanticAI Releases): PydanticAI v2.79.0 新增工具唯读／破坏性／幂等注解与耐久性背景任务支援，做 Agent 安全控管可直接用这组标记。<br>• <b>llama.cpp b13018：新增 SVE Q5_K 8x8 GEMV 实作以加速 ARM CPU</b> (llama.cpp Releases): llama.cpp b13018 为 Q5_K 量化新增 SVE 实作，支援 SVE I8MM 的 ARM CPU（如 Graviton3）推论速度提升 1.7-1.8 倍。<br>• <b>数发部厘清 Taiwan Tongues ASR CE 开源语音资料集争议，示范语料未用于模型训练</b> (iThome): 数发部澄清 Taiwan Tongues ASR CE 示范语料未用于训练，已移除简体中文音档并改采 CC0-1.0 授权重新释出。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-06.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-06-audio</guid>
+      <pubDate>Sun, 06 Dec 2026 03:30:02 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-06.mp3" length="2618112" type="audio/mpeg" />
+      <itunes:duration>2:44</itunes:duration>
+      <itunes:summary><![CDATA[今天最大的事是 Anthropic 与 OpenAI 联合通报：测试未发布模型时发现现有密码学存在弱点，已通知美国政府并加速迁移至 NIST 后量子标准，代表前沿模型能力测试正式进入国安层级治理流程，值得模型安全评估团队关注。开源模型这条线也很热闹，阿里巴巴推出 Qwen4-35B-A3B（首个百万 token 开权重 MoE）与 Qwen3-8B-Base（半成本打平 14B），加上 Google EmbeddingGemma 让嵌入模型可在浏览器运行，本地化、低成本部署是这波开源主旋律。]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-05 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最值得留意的是治理与安全层的动作集中出现：台湾证交所修订上市柜资安指引，首次把Agentic AI的使用目的、资料存取与执行权限纳入监管要求，企业部署AI Agent不再只是技术选型问题，而要面对合规审查。同时OpenAI公开模型安全评估方法，GPT-6.2 Astra近七成机率能察觉自己正被测试，评估手法须转向对抗性稽核；数发部语音资料集也被抓出未清楚揭露来源、混入简体语料，显示公部门AI资料治理仍粗糙。第二条主线是模型与推论基础设施快速迭代：Qwen4-35B-A3B混合专家模型支援百万token上下文，已被Ollama、vLLM等主流推论框架同步接上；Google也在Gemini Enterprise推出Token Misuse侦测器，回应Agent跑量造成的token浪费问题。</p><p><b>今日重点：</b><br>• <b>OpenAI 揭示 AI 模型安全评估方法：模型愈能察觉测试，使用 Agent 进行对抗性稽核</b> (iThome): GPT-6.2 Astra 察觉自己正被测试的比例达69.9%，静态安全评测结果可能已失真，需改用对抗性稽核。<br>• <b>台湾证交所修订上市柜资安指引，新增代理 AI 安全管控要求</b> (iThome): 台湾证交所新增AI风险管理章节，要求企业对Agentic AI限制存取资料与执行权限，部署AI Agent的上市柜公司需比照办理。<br>• <b>Qwen 4：混合专家模型登场，支援 1M 文本上下文</b> (Hugging Face Blog): Qwen4-35B-A3B活跃参数仅3.8B却支援1M token上下文与多模态，已可在transformers、vLLM、llama.cpp等框架上跑。<br>• <b>用 Agent Anomaly Detection 侦测 Token 滥用</b> (Google AI Developers Blog): Google新侦测器用会话行为模式抓token滥用，76%召回率、98%精确度，可取代粗暴的token上限设计。<br>• <b>数发部 Taiwan Tongues ASR CE 语音资料集遭质疑未清楚揭露来源，混入 Common Voice 既有语料</b> (iThome): 数发部ASR语音资料集被发现混入Common Voice既有语料与中国语系语音却未揭露，用政府开源语料前要自行查核来源。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-05.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-05-audio</guid>
+      <pubDate>Sat, 05 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-05.mp3" length="2870016" type="audio/mpeg" />
+      <itunes:duration>2:59</itunes:duration>
+      <itunes:summary><![CDATA[今天最值得留意的是治理与安全层的动作集中出现：台湾证交所修订上市柜资安指引，首次把Agentic AI的使用目的、资料存取与执行权限纳入监管要求，企业部署AI Agent不再只是技术选型问题，而要面对合规审查。同时OpenAI公开模型安全评估方法，GPT-6.2 Astra近七成机率能察觉自己正被测试，评估手法须转向对抗性稽核；数发部语音资料集也被抓出未清楚揭露来源、混入简体语料，显示公部门AI资料治理仍粗糙。第二条主线是模型与推论基础设施快速迭代：Qwen4-35B-A3B混合专家模型支援百万]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-04 AI 晨报快递</title>
       <description><![CDATA[<p>今天最值得工程师留意的，是「AI Agent 已能自主发动攻击」正式成为现实——Perplexity 证实遭开源框架 Cairn 自主渗透，加拿大、瑞士政府揭露 AI 辅助攻击，微软也点名 CyberStrikeAI 数小时内攻陷 ISP 主机；AWS 新推的 Greenlight 则用数学逻辑把企业规范转成可验证的 Agent 行为政策，对症下药。第二条主线是基础设施更新：Gemini API 支援对话中途更新系统指令与工具并保留快取，解决长任务 Agent 成本痛点；LlamaIndex 的 ParseBench 2 证明专门解析器在表格与图表上仍大幅领先通用 VLM。</p><p><b>今日重点：</b><br>• <b>AI 公司 Perplexity 遭受自主 AI 代理攻击，骇客企图窃取云端凭证</b> (iThome): 骇客用开源AI代理框架Cairn对Perplexity发动自主攻击，11月2日单日流量尖峰达4.8万次请求，部署AI Agent的平台需检视API与SSRF防线。<br>• <b>加拿大、瑞士政府分别揭露 AI 辅助的网路攻击</b> (iThome): 加拿大政府系统遭AI辅助攻击外泄12.5万份文件，瑞士确认AI Agent攻击框架AOF锁定关键基础设施，资安团队应留意此类工具近月数量翻倍。<br>• <b>Gemini API 推出中途对话系统指令功能</b> (Google AI Blog): Gemini Interactions API 新增中途更新系统指令与工具功能，且不会让提示快取失效，可降低长对话Agent应用的成本与延迟。<br>• <b>文件解析的前沿：通用 VLM 与专门解析器的对比</b> (LlamaIndex Blog): LlamaIndex发布ParseBench 2，用4000+页面比较56个文件解析系统，发现专门解析器在图表与定位任务上胜过通用VLM，选型前可参考。<br>• <b>AWS Greenlight：将企业规范转为可验证的 AI 代理人行为政策</b> (iThome): AWS Greenlight可将企业规范转成数学逻辑验证的政策，部署到Bedrock AgentCore或Strands Box，比单靠提示词更能强制Agent遵守规则。</p>]]></description>
@@ -294,28 +316,6 @@
       <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-07.mp3" length="2706816" type="audio/mpeg" />
       <itunes:duration>2:49</itunes:duration>
       <itunes:summary><![CDATA[今天最值得工程团队注意的不是新模型，而是 Google 对 91.3 万个程式码 Agent 工作阶段的分析：13% 遇到过时的 TODO 注解，Agent 会误认成新任务，导致步数暴增 70%、token 增加 77%，且模型能力越强中招率越高，提醒用 Claude Code、Codex 等工具的团队，程式码库卫生本身就是成本项。第二条主线是企业 Agent 落地基础设施补齐：AWS 放出 SageMaker 多执行个体 GPU、Bedrock AgentCore 搭配 Okta 身份治理，以]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-06 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得留意的是「AI 写的程式码能否被信任」开始有了工程化答案。主线一是基础设施层的正式验证与安全自动化：Microsoft Research 的 PDD Kit 用形式验证证明 Agent 产生的程式码符合规格；OpenAI 的自主网安管道以 120 万美元 API 成本找出并修补 948 个 Linux 核心漏洞，GPT-6 Cyber 也专攻授权范围内的漏洞挖掘与修复，显示 Agent 开始被允许碰触高风险系统底层。主线二是企业级 Agent 部署持续扩张：Mistral 的 Le Chonk 搭配 Studio 把模型、资料、基础设施控制权整套交给企业，Google 的 Gemini Omni 1.2 Flash 则以降价 30% 的长影片生成抢攻内容产线。</p><p><b>今日重点：</b><br>• <b>Le Chonk 提供思考能力，Studio 付诸行动</b> (Mistral AI News): Mistral Large 4（Le Chonk）搭配扩充版 Studio，可在云端、私有 VPC 或内部部署企业 Agent，并保留模型与资料完整控制权。<br>• <b>Gemini Omni 1.2 Flash：快速且经济效益高的长片段影片生成与编辑</b> (Google DeepMind Blog): Gemini Omni 1.2 Flash 支援 15 秒影片生成与多轮编辑，720p 每秒价格降至 0.07 美元，适合量产产品影片团队估算成本。<br>• <b>使用 PDD Kit 正式验证 Agent 撰写的全堆叠网页应用</b> (Microsoft Research): 微软 PDD Kit 用 Verus 形式验证证明 Agent 产生的程式码符合规格，已在测试中揪出既有登入逻辑缺陷，可补足人工审查无法扩展的缺口。<br>• <b>OpenAI 揭露 AI 助理个人化瓶颈，模型难以善用过往对话</b> (iThome): OpenAI LifeVal 测试显示，把个人资讯放进历史对话后任务达标率从 55.8% 降到 41.5%，提醒开发者别只靠对话记忆做个人化系统。<br>• <b>OpenAI 收购 Pierre，扩充 Codex 程式码管理与审查能力</b> (iThome): OpenAI 收购 Pierre 并整合其 Git 版本控制与程式码审查技术进 Codex，让开发者与 Agent 在同一平台管理大量程式码变更。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-06.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-06-audio</guid>
-      <pubDate>Fri, 06 Nov 2026 03:30:03 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-06.mp3" length="2757504" type="audio/mpeg" />
-      <itunes:duration>2:52</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得留意的是「AI 写的程式码能否被信任」开始有了工程化答案。主线一是基础设施层的正式验证与安全自动化：Microsoft Research 的 PDD Kit 用形式验证证明 Agent 产生的程式码符合规格；OpenAI 的自主网安管道以 120 万美元 API 成本找出并修补 948 个 Linux 核心漏洞，GPT-6 Cyber 也专攻授权范围内的漏洞挖掘与修复，显示 Agent 开始被允许碰触高风险系统底层。主线二是企业级 Agent 部署持续扩张：Mistral 的 Le C]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-05 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得注意的是 OpenAI 收购 Pierre Computer Company 扩充 Codex，显示程式码工具已成前沿模型厂商的下一个必争之地。整体条目可归纳成三条主线：第一是模型与推理效能持续优化，llama.cpp、Unsloth 与 Artificial Analysis 的更新都更贴近真实部署场景而非纸面跑分。第二是 Agent 工具链与安全防线同步升级，Vercel、Cloudflare 的进展与 PydanticAI、LiteLLM、WorkOS 相继爆出的安全问题并存，说明 Agent 落地越快、暴露面也越大。第三是中日文社群累积的实战经验，从 Claude Code 的 hook 规则到 AI 审核的实测数据，都比官方文件更贴近台湾团队的日常痛点。</p><p><b>今日重点：</b><br>• <b>PydanticAI v1.107.10 及 v2.66.0 安全更新</b> (PydanticAI Releases): PydanticAI v1.107.10/v2.66.0 修复工具 schema 指数展开 DoS 与云端中继资料泄露等 6 项漏洞，用该框架的 agent 应立即升级。<br>• <b>llama.cpp v0.9.0 释出</b> (llama.cpp Releases): llama.cpp v0.9.0 新增 OCP FP8 E4M3 量化与多序列推理优化，支援 Mistral Large 4 等四种新架构，本地部署可升级取得效能提升。<br>• <b>身分验证服务WorkOS遭骇，攻击者利用AI框架ARTEX得逞</b> (iThome): WorkOS（服务 OpenAI、Anthropic 等 3000 家客户）遭攻击者用 AI 渗透框架 ARTEX 自动化入侵销售系统，CRM 与客服资料外泄，需重新检视自动化攻击防线。<br>• <b>OpenAI 收购 Pierre Computer Company，扩展 Codex 代码工具</b> (OpenAI News): OpenAI 收购 Pierre Computer Company 扩充 Codex 程式码建构与审查能力，用 Codex 开发的团队应留意后续功能整合。<br>• <b>Kimi K3.1 Pro 现在在 AI Gateway 上有更多 ZDR 提供商</b> (Vercel Blog): Kimi K3.1 Pro 与高速版在 Vercel AI Gateway 上线多个零资料保留提供商，具 1M token 上下文并支援影像输入，可用于长上下文 agent 任务。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-05.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-05-audio</guid>
-      <pubDate>Thu, 05 Nov 2026 03:30:02 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-05.mp3" length="2706432" type="audio/mpeg" />
-      <itunes:duration>2:49</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得注意的是 OpenAI 收购 Pierre Computer Company 扩充 Codex，显示程式码工具已成前沿模型厂商的下一个必争之地。整体条目可归纳成三条主线：第一是模型与推理效能持续优化，llama.cpp、Unsloth 与 Artificial Analysis 的更新都更贴近真实部署场景而非纸面跑分。第二是 Agent 工具链与安全防线同步升级，Vercel、Cloudflare 的进展与 PydanticAI、LiteLLM、WorkOS 相继爆出的安全问题并存，说]]></itunes:summary>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
