@@ -20,7 +20,18 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <itunes:category text="Technology" />
-    <lastBuildDate>Sun, 06 Dec 2026 03:35:04 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:33:41 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-07 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最值得留意的是 Next.js 16.5 正式把 Go 纳入 API 端点选项——Vercel 用实测数据说话，Go 版端点 CPU 耗时只有 TypeScript 的五分之一，讯息很清楚：AI Agent 时代后端不该死守单一语言，效能敏感路径该换就换。围绕这条主线，今天有三股力量汇流。第一是推论成本工程：量化版本、去限制模型，以及 Gemini 路由器实验，都在讲怎么用更少资源拿到同样甚至更好的输出。第二是 Agent 工具链成熟化：Figma 的 MCP 伺服器让设计系统变成可执行程式码，加上大量关于记忆管理与多帐户切换的实战笔记，显示 Agent 开发已进入把流程跑顺的细节阶段。</p><p><b>今日重点：</b><br>• <b>Next.js 16.5 加入 Go 语言支援，AI 时代编译语言效率成关键</b> (Publickey): Next.js 16.5 加入 Go 语言写 API 端点，实测 CPU 耗时仅 TypeScript 的 1/5，适合高频 Agent 呼叫后端。<br>• <b>Qwen4-35B Heretic 版本透过本地量化将拒绝率降低 76%</b> (AlphaSignal): Qwen4-35B-A3B 去限制 GGUF 版本用方向消融将 50 个越狱提示拒绝率降低 76%，本地部署即可用。<br>• <b>TurinTech 的 Nemotron 3.5 量化版本精度超越 Unsloth</b> (AlphaSignal): TurinTech 的 Nemotron 3.5 量化版 KL 散度比 Unsloth 低 24–33%，RTX 3060 可跑，想压低本地推论误差能直接替换。<br>• <b>Anthropic 与 OpenAI 联合声明支持后量子密码标准</b> (Qiita (AI)): Anthropic 与 OpenAI 共同宣布用未发布模型测出密码弱点，呼吁加速 PQC 迁移，维运 TLS／PKI 的团队该提前评估。<br>• <b>Gemini 4 模型路由器实验：便宜模型意外胜出</b> (Qiita (LLM)): Gemini 路由器实验：便宜模型加检查机制达 100% 合格率，成本只要上位模型的 1/3，省钱路由策略可参考。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-07.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-07-audio</guid>
+      <pubDate>Mon, 07 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-07.mp3" length="2626176" type="audio/mpeg" />
+      <itunes:duration>2:44</itunes:duration>
+      <itunes:summary><![CDATA[今天最值得留意的是 Next.js 16.5 正式把 Go 纳入 API 端点选项——Vercel 用实测数据说话，Go 版端点 CPU 耗时只有 TypeScript 的五分之一，讯息很清楚：AI Agent 时代后端不该死守单一语言，效能敏感路径该换就换。围绕这条主线，今天有三股力量汇流。第一是推论成本工程：量化版本、去限制模型，以及 Gemini 路由器实验，都在讲怎么用更少资源拿到同样甚至更好的输出。第二是 Agent 工具链成熟化：Figma 的 MCP 伺服器让设计系统变成可执行程式]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-06 AI 晨报快递</title>
       <description><![CDATA[<p>今天最大的事是 Anthropic 与 OpenAI 联合通报：测试未发布模型时发现现有密码学存在弱点，已通知美国政府并加速迁移至 NIST 后量子标准，代表前沿模型能力测试正式进入国安层级治理流程，值得模型安全评估团队关注。开源模型这条线也很热闹，阿里巴巴推出 Qwen4-35B-A3B（首个百万 token 开权重 MoE）与 Qwen3-8B-Base（半成本打平 14B），加上 Google EmbeddingGemma 让嵌入模型可在浏览器运行，本地化、低成本部署是这波开源主旋律。</p><p><b>今日重点：</b><br>• <b>Anthropic 与 OpenAI 联合声明：AI 模型在密码学中的新发现</b> (Anthropic News): Anthropic 与 OpenAI 测试未发布模型时发现密码学弱点，已通报美国政府并加速迁移 NIST 后量子标准，2027上半年前完成关键系统迁移。<br>• <b>Model Context Protocol 伺服器 v2.7.0 发布</b> (MCP Servers Releases): MCP 伺服器升级至 v2.7.0 修复 32 个漏洞（5严重、11高风险），含 git 工具档案系统逃逸漏洞，生产环境应立即升级。<br>• <b>PydanticAI v2.79.0 发布</b> (PydanticAI Releases): PydanticAI v2.79.0 新增工具唯读／破坏性／幂等注解与耐久性背景任务支援，做 Agent 安全控管可直接用这组标记。<br>• <b>llama.cpp b13018：新增 SVE Q5_K 8x8 GEMV 实作以加速 ARM CPU</b> (llama.cpp Releases): llama.cpp b13018 为 Q5_K 量化新增 SVE 实作，支援 SVE I8MM 的 ARM CPU（如 Graviton3）推论速度提升 1.7-1.8 倍。<br>• <b>数发部厘清 Taiwan Tongues ASR CE 开源语音资料集争议，示范语料未用于模型训练</b> (iThome): 数发部澄清 Taiwan Tongues ASR CE 示范语料未用于训练，已移除简体中文音档并改采 CC0-1.0 授权重新释出。</p>]]></description>
@@ -305,17 +316,6 @@
       <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-08.mp3" length="2522496" type="audio/mpeg" />
       <itunes:duration>2:38</itunes:duration>
       <itunes:summary><![CDATA[今天最值得留意的是 Linux 核心 IPv4 TCP 漏洞 CVE-2026-98432，CVSS 9.8 分，Anthropic 证实 Claude 能协助写出可利用程式码，代表 AI 辅助漏洞利用已从理论走向实测，资安团队得优先排查多路径 TCP 监听服务并尽快套用修补。此外部署工具链也有进展：Semantic Kernel、CrewAI 更新补齐 MCP 与向量搜寻细节，Vercel 的 json-render 让 Agent 输出转成 Slack、Teams 卡片，llama.cpp ]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-07 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得工程团队注意的不是新模型，而是 Google 对 91.3 万个程式码 Agent 工作阶段的分析：13% 遇到过时的 TODO 注解，Agent 会误认成新任务，导致步数暴增 70%、token 增加 77%，且模型能力越强中招率越高，提醒用 Claude Code、Codex 等工具的团队，程式码库卫生本身就是成本项。第二条主线是企业 Agent 落地基础设施补齐：AWS 放出 SageMaker 多执行个体 GPU、Bedrock AgentCore 搭配 Okta 身份治理，以及 Greenlight Financial 用 AgentCore 将每月 4000 件安全案件自动解决九成以上，显示重点已从「能不能跑」转向「怎么管权限、省 GPU」。</p><p><b>今日重点：</b><br>• <b>OpenAI 发表 GPT-6 Cyber，在 Firefox 发现 81 个未知高风险漏洞</b> (iThome): GPT-6 Cyber 在 ExploitGym 达 48.5%、揪出 Firefox 81 个未知漏洞，资安团队要留意其漏洞利用能力已跳级为 Critical。<br>• <b>Google AI 分析：程式码 Agent 被 TODO 注解干扰的成本</b> (Google AI Developers Blog): 91.3 万个 Agent 工作阶段显示过时 TODO 注解让步数多 70%、token 多 77%，清理程式码库注解能直接省成本。<br>• <b>Greenlight Financial 在 Amazon Bedrock AgentCore 上构建自主安全运营中心解决方案</b> (AWS ML Blog): Greenlight Financial 用 Bedrock AgentCore 的 Luna Agent 每月自动处理 4000 件安全案件逾 90%，可参考其多层 Agent 记忆体架构。<br>• <b>OpenSSH 修补长密码身分验证绕过漏洞 SSHole</b> (iThome): OpenSSH CVE-2026-123158 让 257–1024 字元长密码可绕过验证登入无密码帐号，CVSS 8.1，应立即升级到 10.6p2。<br>• <b>SageMaker Inference 支援多执行个体 GPU 以最大化模型端点 GPU 利用率</b> (AWS ML Blog): SageMaker 新增多执行个体 GPU 支援，小模型也能共用单张 GPU，部署多模型时可降低闲置成本。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-07.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-07-audio</guid>
-      <pubDate>Sat, 07 Nov 2026 03:30:03 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-07.mp3" length="2706816" type="audio/mpeg" />
-      <itunes:duration>2:49</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得工程团队注意的不是新模型，而是 Google 对 91.3 万个程式码 Agent 工作阶段的分析：13% 遇到过时的 TODO 注解，Agent 会误认成新任务，导致步数暴增 70%、token 增加 77%，且模型能力越强中招率越高，提醒用 Claude Code、Codex 等工具的团队，程式码库卫生本身就是成本项。第二条主线是企业 Agent 落地基础设施补齐：AWS 放出 SageMaker 多执行个体 GPU、Bedrock AgentCore 搭配 Okta 身份治理，以]]></itunes:summary>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
