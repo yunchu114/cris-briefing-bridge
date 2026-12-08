@@ -20,7 +20,18 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <itunes:category text="Technology" />
-    <lastBuildDate>Mon, 07 Dec 2026 03:33:41 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:35:48 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-08 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最值得留意的是企业级 Agent 生态的两面：工具链在快速成熟，但安全风险也同步放大。MCP 参考伺服器修补 32 项漏洞（含 20 项 Git 伺服器相关），AI 代理人操作遭窜改储存库可能被诱导执行恶意程式，Triple Whale 遭骇事件正是案例——攻击者利用 ARTEX 代理框架全天候试探，波及近三分之一客户，提醒团队重新检视权限边界与输入验证。另一条主线是 Agent 工具链与成本优化并进：OpenAI Agents SDK 推到 alpha.5，补齐 guardrail、工作阶段复原等生产级功能；GitHub Copilot Fusion 靠动态选模型拿下编码代理榜首，成本只要 Opus 5.5 方案的三分之一，显示「性价比路由」正成为部署 Agent 的标配思路。</p><p><b>今日重点：</b><br>• <b>MCP 参考伺服器修补 32 项安全漏洞，AI 代理人操作恶意 Git 储存库恐执行未授权程式</b> (iThome): MCP 参考伺服器 2.7.0 修补 32 项漏洞，20 项在 Git 伺服器，用 MCP 开发的团队应立即升级避免代理执行恶意程式。<br>• <b>AI 冲击现行公钥密码学，256 位元 ECC 恐已遭破解，专家呼吁加速后量子密码学转型</b> (iThome): 256 位元 ECC 可能已遭 AI 破解，Chrome／Edge 2027年3月停止信任 ECDSA P-256，该规划转用 ML-DSA 或 P-384。<br>• <b>GitHub Copilot Fusion：排名第一的程式码代理，成本仅为三分之一</b> (GitHub Blog (AI &amp; ML)): GitHub Copilot Fusion 在 Terminal-Bench 4.1 拿下 71.2% 解决率，成本比 Claude Code+Opus 5.5 低 57–88%，适合长任务重构省钱。<br>• <b>OpenAI Agents SDK v1.0.0-alpha.5</b> (OpenAI Agents SDK Releases): OpenAI Agents SDK alpha.5 新增 guardrail 规则检查与工作阶段复原，沙盒可继承执行器环境变数并支援 MCP 伺服器。<br>• <b>电商数据分析平台 Triple Whale 遭骇客利用 AI 代理框架 ARTEX 攻击</b> (iThome): Triple Whale 遭 AI 代理框架 ARTEX 攻击，三分之一客户个资外泄，提醒导入第三方 AI 服务前要检视边界防护。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-08.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-08-audio</guid>
+      <pubDate>Tue, 08 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-08.mp3" length="2914176" type="audio/mpeg" />
+      <itunes:duration>3:02</itunes:duration>
+      <itunes:summary><![CDATA[今天最值得留意的是企业级 Agent 生态的两面：工具链在快速成熟，但安全风险也同步放大。MCP 参考伺服器修补 32 项漏洞（含 20 项 Git 伺服器相关），AI 代理人操作遭窜改储存库可能被诱导执行恶意程式，Triple Whale 遭骇事件正是案例——攻击者利用 ARTEX 代理框架全天候试探，波及近三分之一客户，提醒团队重新检视权限边界与输入验证。另一条主线是 Agent 工具链与成本优化并进：OpenAI Agents SDK 推到 alpha.5，补齐 guardrail、工作阶]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-07 AI 晨报快递</title>
       <description><![CDATA[<p>今天最值得留意的是 Next.js 16.5 正式把 Go 纳入 API 端点选项——Vercel 用实测数据说话，Go 版端点 CPU 耗时只有 TypeScript 的五分之一，讯息很清楚：AI Agent 时代后端不该死守单一语言，效能敏感路径该换就换。围绕这条主线，今天有三股力量汇流。第一是推论成本工程：量化版本、去限制模型，以及 Gemini 路由器实验，都在讲怎么用更少资源拿到同样甚至更好的输出。第二是 Agent 工具链成熟化：Figma 的 MCP 伺服器让设计系统变成可执行程式码，加上大量关于记忆管理与多帐户切换的实战笔记，显示 Agent 开发已进入把流程跑顺的细节阶段。</p><p><b>今日重点：</b><br>• <b>Next.js 16.5 加入 Go 语言支援，AI 时代编译语言效率成关键</b> (Publickey): Next.js 16.5 加入 Go 语言写 API 端点，实测 CPU 耗时仅 TypeScript 的 1/5，适合高频 Agent 呼叫后端。<br>• <b>Qwen4-35B Heretic 版本透过本地量化将拒绝率降低 76%</b> (AlphaSignal): Qwen4-35B-A3B 去限制 GGUF 版本用方向消融将 50 个越狱提示拒绝率降低 76%，本地部署即可用。<br>• <b>TurinTech 的 Nemotron 3.5 量化版本精度超越 Unsloth</b> (AlphaSignal): TurinTech 的 Nemotron 3.5 量化版 KL 散度比 Unsloth 低 24–33%，RTX 3060 可跑，想压低本地推论误差能直接替换。<br>• <b>Anthropic 与 OpenAI 联合声明支持后量子密码标准</b> (Qiita (AI)): Anthropic 与 OpenAI 共同宣布用未发布模型测出密码弱点，呼吁加速 PQC 迁移，维运 TLS／PKI 的团队该提前评估。<br>• <b>Gemini 4 模型路由器实验：便宜模型意外胜出</b> (Qiita (LLM)): Gemini 路由器实验：便宜模型加检查机制达 100% 合格率，成本只要上位模型的 1/3，省钱路由策略可参考。</p>]]></description>
@@ -305,17 +316,6 @@
       <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-09.mp3" length="2305920" type="audio/mpeg" />
       <itunes:duration>2:24</itunes:duration>
       <itunes:summary><![CDATA[今天最值得留意的是 Agent 工程基础设施全面补强：OpenAI Agents SDK 推出 alpha 版，加入自订储存、语音与托管工具、MCP 权限模式重整，升级前务必检查新预设的 strict 写入政策与隐式推理设定是否影响既有流程。第二条主线是模型与推理效率的硬指标之争：IBM Granite-TTM-R3 在 CPU 上免 GPU 达高速预测，Ricursive 以低成本训出的 65B 稠密模型在代理式编程上赢过 15 倍大的 MoE，显示「堆参数」不再是唯一路线，工程取舍与架构效率]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-08 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得留意的是 Linux 核心 IPv4 TCP 漏洞 CVE-2026-98432，CVSS 9.8 分，Anthropic 证实 Claude 能协助写出可利用程式码，代表 AI 辅助漏洞利用已从理论走向实测，资安团队得优先排查多路径 TCP 监听服务并尽快套用修补。此外部署工具链也有进展：Semantic Kernel、CrewAI 更新补齐 MCP 与向量搜寻细节，Vercel 的 json-render 让 Agent 输出转成 Slack、Teams 卡片，llama.cpp 新增 MoE 快取 CPU 卸载，对本地推理是实质优化。</p><p><b>今日重点：</b><br>• <b>llama.cpp b12191：MoE 快取优化与 CPU 卸载支援</b> (llama.cpp Releases): llama.cpp 新增 --moe-cache-cpu-share 参数与自动调教脚本，VRAM 有限时可动态分担 MoE 专家计算到 CPU。<br>• <b>Linux 核心 IPv4 TCP 连线重大漏洞 CVE-2026-98432，Anthropic 的 Claude AI 示范利用方式</b> (iThome): Linux 核心 IPv4 TCP 漏洞 CVE-2026-98432 评分 9.8，影响 2016 年后所有版本，Claude 已能写出利用程式码，伺服器需尽快套用各发行版修补。<br>• <b>Chat SDK Agent 支援 json-render 生成式 UI 串流</b> (Vercel Blog): Chat SDK Agent 用 json-render 把 JSON 自动转成 Slack Block Kit、Teams Adaptive Cards，省去为每平台写专属工具。<br>• <b>AI Gateway 新增 DeepSeek 搜寻与取得工具</b> (Vercel Blog): AI Gateway 新增 DeepSeek Search／Fetch 工具，单一 API Key 免额外帐户，每千次请求各收 0.75 美元。<br>• <b>Semantic Kernel 1.82.0 与 Python 1.47.0 版本更新</b> (Semantic Kernel Releases): Semantic Kernel 1.82.0／Python 1.47.0 修复 MCP 初始化失败与多个向量资料库搜寻问题，Python 停止支援 3.10 改支援到 3.14。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-08.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-08-audio</guid>
-      <pubDate>Sun, 08 Nov 2026 03:30:03 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-08.mp3" length="2522496" type="audio/mpeg" />
-      <itunes:duration>2:38</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得留意的是 Linux 核心 IPv4 TCP 漏洞 CVE-2026-98432，CVSS 9.8 分，Anthropic 证实 Claude 能协助写出可利用程式码，代表 AI 辅助漏洞利用已从理论走向实测，资安团队得优先排查多路径 TCP 监听服务并尽快套用修补。此外部署工具链也有进展：Semantic Kernel、CrewAI 更新补齐 MCP 与向量搜寻细节，Vercel 的 json-render 让 Agent 输出转成 Slack、Teams 卡片，llama.cpp ]]></itunes:summary>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
