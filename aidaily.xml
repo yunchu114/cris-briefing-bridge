@@ -20,7 +20,18 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <itunes:category text="Technology" />
-    <lastBuildDate>Tue, 08 Dec 2026 03:35:48 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:35:59 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-09 AI 晨报快递</title>
+      <description><![CDATA[<p>今天的讯号很一致：Agent 不再只是聊天，而是被塞进决策链的每一环，「谁该用模型、谁该用程式码」成为核心工程问题。多篇日文来源指向同一结论：判断交给 LLM、计算与风险控制交给程式码，才能把不确定性锁在可接受范围。部署面也在补基础设施缺口——独立身份认证、分层沙箱隔离、模型与硬体优化，显示 Agent 规模化后安全边界与推理效能已是标配而非选配。另一条线是合规与成本意识抬头：把审核规则变成 AI 可读的结构化资料，用更省 token 的方式大幅压低 RAG 成本，提醒「省 token、守规则」比堆更大模型务实。建议台湾团队这周挑一个现有 Agent 专案，检查是否还在用共用 API 金钥跑背景任务，并试著把确定性高的子逻辑抽出来用程式码硬编，而非全部丢给模型猜。</p><p><b>今日重点：</b><br>• <b>vLLM v0.35.0 版本发布</b> (vLLM Releases): vLLM v0.35.0 新增 Kimi K3.1 Pro、Tencent HY4 等 15+ 模型支援，GLM-5.3-Flash 在 GB300 吞吐提升 27%，推理部署团队应升级。<br>• <b>Ollama v0.40.22 版本发布</b> (Ollama Releases): Ollama v0.40.22 改进 Qwen4 推理级别与 Metal 效能，本地跑模型的开发者可直接更新取得优化。<br>• <b>app-store-compliance：用 Skill 和 Hook 让 AI 也懂应用商店审核合规</b> (iThome): app-store-compliance 将上架退件规则编码成 JSON 与可执行脚本，接 Claude Code／Codex 做 App 开发时能自动挡下合规地雷。<br>• <b>Meta Muse AI 购物助手登台德国，媒体集团推AI Agent助客户决策</b> (INSIDE): Meta Muse 购物助手 12/7 起于德国上线并串接 PayPal 完成交易，示范 Agent 工具呼叫与金流权限管理的实战设计。<br>• <b>SageMaker HyperPod EKS 在 Studio 新增训练、部署、可观测能力</b> (AWS ML Blog): SageMaker Studio 直接整合 HyperPod 训练提交、部署与可观测工具，用 AWS 训练大型模型的团队可省去跨工具切换。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-09.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-09-audio</guid>
+      <pubDate>Wed, 09 Dec 2026 03:30:02 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-09.mp3" length="2826240" type="audio/mpeg" />
+      <itunes:duration>2:57</itunes:duration>
+      <itunes:summary><![CDATA[今天的讯号很一致：Agent 不再只是聊天，而是被塞进决策链的每一环，「谁该用模型、谁该用程式码」成为核心工程问题。多篇日文来源指向同一结论：判断交给 LLM、计算与风险控制交给程式码，才能把不确定性锁在可接受范围。部署面也在补基础设施缺口——独立身份认证、分层沙箱隔离、模型与硬体优化，显示 Agent 规模化后安全边界与推理效能已是标配而非选配。另一条线是合规与成本意识抬头：把审核规则变成 AI 可读的结构化资料，用更省 token 的方式大幅压低 RAG 成本，提醒「省 token、守规则」]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-08 AI 晨报快递</title>
       <description><![CDATA[<p>今天最值得留意的是企业级 Agent 生态的两面：工具链在快速成熟，但安全风险也同步放大。MCP 参考伺服器修补 32 项漏洞（含 20 项 Git 伺服器相关），AI 代理人操作遭窜改储存库可能被诱导执行恶意程式，Triple Whale 遭骇事件正是案例——攻击者利用 ARTEX 代理框架全天候试探，波及近三分之一客户，提醒团队重新检视权限边界与输入验证。另一条主线是 Agent 工具链与成本优化并进：OpenAI Agents SDK 推到 alpha.5，补齐 guardrail、工作阶段复原等生产级功能；GitHub Copilot Fusion 靠动态选模型拿下编码代理榜首，成本只要 Opus 5.5 方案的三分之一，显示「性价比路由」正成为部署 Agent 的标配思路。</p><p><b>今日重点：</b><br>• <b>MCP 参考伺服器修补 32 项安全漏洞，AI 代理人操作恶意 Git 储存库恐执行未授权程式</b> (iThome): MCP 参考伺服器 2.7.0 修补 32 项漏洞，20 项在 Git 伺服器，用 MCP 开发的团队应立即升级避免代理执行恶意程式。<br>• <b>AI 冲击现行公钥密码学，256 位元 ECC 恐已遭破解，专家呼吁加速后量子密码学转型</b> (iThome): 256 位元 ECC 可能已遭 AI 破解，Chrome／Edge 2027年3月停止信任 ECDSA P-256，该规划转用 ML-DSA 或 P-384。<br>• <b>GitHub Copilot Fusion：排名第一的程式码代理，成本仅为三分之一</b> (GitHub Blog (AI &amp; ML)): GitHub Copilot Fusion 在 Terminal-Bench 4.1 拿下 71.2% 解决率，成本比 Claude Code+Opus 5.5 低 57–88%，适合长任务重构省钱。<br>• <b>OpenAI Agents SDK v1.0.0-alpha.5</b> (OpenAI Agents SDK Releases): OpenAI Agents SDK alpha.5 新增 guardrail 规则检查与工作阶段复原，沙盒可继承执行器环境变数并支援 MCP 伺服器。<br>• <b>电商数据分析平台 Triple Whale 遭骇客利用 AI 代理框架 ARTEX 攻击</b> (iThome): Triple Whale 遭 AI 代理框架 ARTEX 攻击，三分之一客户个资外泄，提醒导入第三方 AI 服务前要检视边界防护。</p>]]></description>
@@ -305,17 +316,6 @@
       <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-10.mp3" length="2926464" type="audio/mpeg" />
       <itunes:duration>3:03</itunes:duration>
       <itunes:summary><![CDATA[今天最值得留意的是基础设施层的连环升级：Google端出Pathways单控制器训练系统、第八代TPU与捐赠Agent Substrate、gVisor给CNCF，三件事串起来是在为大规模Agent常态化运行铺路，GitHub揭露的Rubicon架构高并发数据也印证这股压力真实存在。第二条主线是模型与成本的重新定价：Anthropic、Meta新模型主打长流程编程与低成本，加上Vercel报告显示决策模型已占请求量26%、成本仅语言模型1/70，说明「小模型做路由、大模型留给复杂任务」正成为标准]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-09 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得留意的是 Agent 工程基础设施全面补强：OpenAI Agents SDK 推出 alpha 版，加入自订储存、语音与托管工具、MCP 权限模式重整，升级前务必检查新预设的 strict 写入政策与隐式推理设定是否影响既有流程。第二条主线是模型与推理效率的硬指标之争：IBM Granite-TTM-R3 在 CPU 上免 GPU 达高速预测，Ricursive 以低成本训出的 65B 稠密模型在代理式编程上赢过 15 倍大的 MoE，显示「堆参数」不再是唯一路线，工程取舍与架构效率正在反超规模。</p><p><b>今日重点：</b><br>• <b>Agents SDK v0.24.0-alpha.7 发布</b> (OpenAI Agents SDK Releases): OpenAI Agents SDK alpha.7 将 MCP 审批模式重新命名（auto→native）且执行环境预设改为 strict，升级前须检查写入政策设定。<br>• <b>llama.cpp b12211 版本</b> (llama.cpp Releases): llama.cpp b12211 移除 clip.h 并并入 mtmd 模组，使用多模态功能的自架推理专案需同步调整程式码。<br>• <b>MCP Ruby SDK 正式达成 Tier 1，支援 Model Context Protocol 全机能</b> (Publickey): MCP Ruby SDK 正式达成 Tier 1，Ruby 开发者现可用官方全功能 SDK 在生产环境串接 Agent 应用。<br>• <b>Libghostty 1.0 正式发布，Windows 版终端多工器 Rex 即将推出</b> (Publickey): Libghostty 1.0 发布跨平台 C 函式库，已被 JetBrains、Neovim 采用，Windows 版多工器 Rex 数周内推出 Alpha。<br>• <b>@ai-sdk/xai v5.0.40</b> (Vercel AI SDK Releases): Vercel AI SDK 的 xai 提供者升级至 v5.0.40，仅更新依赖项，维护中的专案可直接跟进升版。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-09.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-09-audio</guid>
-      <pubDate>Mon, 09 Nov 2026 03:30:03 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-09.mp3" length="2305920" type="audio/mpeg" />
-      <itunes:duration>2:24</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得留意的是 Agent 工程基础设施全面补强：OpenAI Agents SDK 推出 alpha 版，加入自订储存、语音与托管工具、MCP 权限模式重整，升级前务必检查新预设的 strict 写入政策与隐式推理设定是否影响既有流程。第二条主线是模型与推理效率的硬指标之争：IBM Granite-TTM-R3 在 CPU 上免 GPU 达高速预测，Ricursive 以低成本训出的 65B 稠密模型在代理式编程上赢过 15 倍大的 MoE，显示「堆参数」不再是唯一路线，工程取舍与架构效率]]></itunes:summary>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
