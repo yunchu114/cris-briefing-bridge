@@ -1,21 +1,66 @@
 {
   "version": 1,
-  "date": "2026-12-14",
-  "updated": "2026-12-14T14:49:08+08:00",
+  "date": "2026-12-15",
+  "updated": "2026-12-15T12:15:30+08:00",
   "sections": [
     {
       "id": "ai",
       "title": "AI 前沿科技",
       "items": [
         {
-          "title": "OpenAI 公开 12 篇数学手稿，声称证明扩展黎曼假设等难题",
-          "summary": "12月12日公开手稿与 Lean 形式化证明，独立运行检查通过，但未经同行评审、结论尚不能当定论。",
-          "url": "https://onthewire.ai/section/research"
+          "title": "DeepSeek 发布并开源 V4.1-Flash-1214",
+          "summary": "新增电脑操作与并行工具调用，网页/App/API 同步切换、价格不变，权重 MIT 开源，由 NVIDIA GPU 与昇腾 950DT 联合训练。",
+          "url": "https://api-docs.deepseek.com/updates/"
         },
         {
-          "title": "DIGITIMES 周报：台积电亚利桑那成本约为台湾 2 倍，长鑫 HBM3E 据报量产",
-          "summary": "张忠谋称亚利桑那单位成本约为台湾两倍；长鑫据报11月量产 HBM3E、初始良率约40%，为报道口径未经公司证实。",
-          "url": "https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html"
+          "title": "OpenAI 推出 Skydive（ChatGPT Mac 版）",
+          "summary": "用桌面实时视频流替代逐次截图，语音/打字即可代操作电脑，官方称响应快 17–26 倍，先向 Pro（欧英瑞除外）与 Business Premium 开放。",
+          "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+        },
+        {
+          "title": "Google 推出免费 Gemini agent",
+          "summary": "在 Agent 标签页用一条连续对话串起 Gmail、日历与后台任务，可打电话给商家、代办购物，先向美、加、澳、韩 18 岁以上个人账号免费推送。",
+          "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/"
+        },
+        {
+          "title": "OpenAI 合并 ChatGPT 的 Chat 与 Work",
+          "summary": "同一对话里可从提问直接转到建站、做幻灯片、操作网页，Plus/Pro/Business 的 ChatGPT 与 Codex 改为共用额度。",
+          "url": "https://www.digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore/"
+        },
+        {
+          "title": "韩国「全民 AI」今日上线",
+          "summary": "政府联合 SK Telecom、KT、Kakao，用本土模型向全体公民免费开放，可办政务、订火车票，2027 年预算约 2500 亿韩元。",
+          "url": "https://www.mt.co.kr/en/tech/2026/12/15/2026121413582887985"
+        },
+        {
+          "title": "Meta「Project Vellum」被法庭文件曝光",
+          "summary": "为训练 AI 计划买入并扫描多达 2000 万本实体书，源于盗版书训练被判高风险后改走合法购买路线，Meta 称法院已认定此做法属合理使用。",
+          "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/"
+        },
+        {
+          "title": "Anthropic 数据中心融资 52.5 亿美元",
+          "summary": "TeraWulf 子公司拟发行 2031 年到期优先担保票据，建肯塔基州三栋数据中心，Anthropic 签 20 年租约。",
+          "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001628280-26-078720/tectonic-exx993pressrelease.htm"
+        },
+        {
+          "title": "快手可灵 Kling 4.5 Preview 上线",
+          "summary": "单次最长生成 45 秒视频，提示词上限翻倍至 16000 token，新增 18 种对白语言与 480p 样片模式，会员抢先体验。",
+          "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+        },
+        {
+          "title": "阿里 HappyWan 登顶六个视频榜",
+          "summary": "Artificial Analysis 盲测中包揽文生视频、图生视频、视频编辑（各含/不含音频）第一，编辑类领先明确、价格为上一代两倍。",
+          "url": "https://neuralbrew.ai/en/articles/2026/12/happywan-tops-six-artificial-analysis-video-leaderboards-narrow-lead/"
+        },
+        {
+          "title": "字节 Seed3D 3.0 发布",
+          "summary": "1–6 张参考图生成 3D 模型，几何最高 4K、纹理最高 8K，带 PBR 材质与部件级精修，已上即梦、火山引擎 API 待开。",
+          "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/"
+        },
+        {
+          "title": "美国四项量子与半导体技术全球出口许可 12 月 15 日生效",
+          "summary": "BIS 临时最终规则要求大型氦制冷系统、低温芯片设计软件、超稳谐振腔、背面供电设计工具出口到全球任何目的地都要逐案申请许可，仅保留 GOV 与 STA 两个例外。",
+          "url": "https://techinbrief.com/news/us-imposes-worldwide-export-licences-on-four-quantum-and-semiconductor-technolog/"
         }
       ]
     },
@@ -24,84 +69,84 @@
       "title": "推特热议",
       "items": [
         {
-          "title": "甘肃定西附近凌晨发生 5.4 级地震，伤亡影响尚未确认",
-          "summary": "12月14日05:13甘肃定西以东约72公里浅源地震，USGS测5.4级、GFZ测5.6级，截至检索时无经核实伤亡报告。",
-          "url": "https://x.com/search?q=%E7%94%98%E8%82%83%20%E5%AE%9A%E8%A5%BF%20%E5%9C%B0%E9%9C%87&f=live"
+          "title": "Apple 智能国行正式上线，Siri 可调用千问",
+          "summary": "12 月 15 日随 iOS 27.3 等推送首批核心功能，与阿里合作在 Siri/写作工具/视觉智能中接入千问，需手动启用扩展，不含 Siri AI。",
+          "url": "https://x.com/search?q=Apple%E6%99%BA%E8%83%BD%20%E5%8D%83%E9%97%AE%20%E5%9B%BD%E8%A1%8C&f=live"
         },
         {
-          "title": "OpenAI 一次放出 12 篇数学论文，宣称攻下扩展黎曼、abc 等猜想",
-          "summary": "内部模型产出12篇预印本加约456万行 Lean 证明，外部机器检查显示主要命题通过，但未经同行评审。",
-          "url": "https://x.com/search?q=OpenAI%20%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%20abc%E7%8C%9C%E6%83%B3&f=live"
+          "title": "DeepSeek V4.1-Flash-1214 发布，首次明牌英伟达+昇腾 950DT 联合训练",
+          "summary": "12 月 14 日晚网页/App/API 同步切换、价格不变、权重 MIT 开源，Terminal-Bench 4.1 从 39.2 升到 61.1，强化 Agent 与电脑操作。",
+          "url": "https://x.com/search?q=DeepSeek%20V4.1%20Flash%20%E6%98%87%E8%85%BE950DT&f=live"
         },
         {
-          "title": "马斯克在 X 连发 AI 预测：2028 年底 ASI 概率“约 100%”",
-          "summary": "马斯克称未来两三年智能体 token 用量将达人类1000倍，对2028年底 AI 远超人类顶尖水平的概率回复约为100%。",
-          "url": "https://x.com/search?q=%E9%A9%AC%E6%96%AF%E5%85%8B%20ASI%202028&f=live"
+          "title": "甘肃会宁 5.8 级地震",
+          "summary": "12 月 14 日 5 时 13 分白银市会宁县发生 5.8 级浅源地震，截至 14 日下午新华社通报甘肃、宁夏合计 61 人死亡、121 人受伤，6300 余间房屋损毁或倒塌。",
+          "url": "https://x.com/search?q=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%20%E5%9C%B0%E9%9C%87%205.8%E7%BA%A7&f=live"
         },
         {
-          "title": "华为营收有望首破万亿，昇腾发货超百万",
-          "summary": "徐直军称今年规模有望超万亿元、昇腾发货破百万，未来5年有望增长10倍，主要短板仍是供应不足。",
-          "url": "https://x.com/search?q=%E5%8D%8E%E4%B8%BA%20%E8%90%A5%E6%94%B6%20%E4%B8%87%E4%BA%BF%20%E6%98%87%E8%85%BE&f=live"
+          "title": "法拉第未来官宣退出整车制造",
+          "summary": "12 月 14 日宣布整体出售整车业务及资产、转向 Physical AI/机器人，造车 12 年投入近 40 亿美元、公开交付仅约 20 辆。",
+          "url": "https://x.com/search?q=%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%20%E9%80%80%E5%87%BA%E6%95%B4%E8%BD%A6%E5%88%B6%E9%80%A0%20%E8%B4%BE%E8%B7%83%E4%BA%AD&f=live"
         },
         {
-          "title": "G20 迈阿密峰会开幕，中美 AI 对话被曝停滞",
-          "summary": "习近平抵达迈阿密出席 G20，预计12月15日与特朗普会晤；金融时报称中美 AI 正式对话已基本停滞，芯片管制是主要堵点。",
-          "url": "https://x.com/search?q=G20%20%E8%BF%88%E9%98%AF%E5%AF%86%20%E4%B8%AD%E7%BE%8E%20AI&f=live"
+          "title": "美股芯片股跳水，英伟达创年内新低",
+          "summary": "12 月 14 日美股三大指数跌超 1%，费城半导体指数跌约 3.1%，英伟达跌超 3%、市值跌破 3 万亿美元。",
+          "url": "https://x.com/search?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%20%E5%B9%B4%E5%86%85%E6%96%B0%E4%BD%8E%20%E8%8A%AF%E7%89%87%E8%82%A1&f=live"
         },
         {
-          "title": "亚马逊要求品牌卖家 12 月 22 日前补齐供应链证明文件",
-          "summary": "亚马逊通知品牌卖家12月22日前提交品牌授权、采购链路、生产商信息等完整供应链证明，逾期可能下架或限制销售权限。",
-          "url": "https://x.com/search?q=%E4%BA%9A%E9%A9%AC%E9%80%8A%20%E4%BE%9B%E5%BA%94%E9%93%BE%E6%96%87%E4%BB%B6%2012%E6%9C%8822%E6%97%A5&f=live"
+          "title": "OpenAI GPT-6.3 Astra 持续发酵",
+          "summary": "原生理解音频与动态画面，持久推理模式可连续工作最长 24 小时，Terminal-Bench 4.1 为 67.3%，API 价格不变、付费额度提升。",
+          "url": "https://x.com/search?q=GPT-6.3%20Astra&f=live"
         },
         {
-          "title": "TikTok 搜索广告正式向卖家开放，测试转化率最高涨 6 倍",
-          "summary": "搜索结果广告位正式开放，测试卖家反馈转化率提升最高达6倍；同批消息还有商家须启用双重验证、逾期暂停提现。",
-          "url": "https://x.com/search?q=TikTok%20%E6%90%9C%E7%B4%A2%E5%B9%BF%E5%91%8A&f=live"
+          "title": "谷歌发布新版 Gemini 智能体",
+          "summary": "12 月 14 日面向个人用户推出，可在后台办购票、比价、致电商家等任务，每晨推送个性化简报，先在美国、加拿大、澳大利亚、韩国上线。",
+          "url": "https://x.com/search?q=Gemini%20%E6%99%BA%E8%83%BD%E4%BD%93%20%E8%B0%B7%E6%AD%8C&f=live"
         },
         {
-          "title": "中东部雨雪冰冻进入最强时段，14–15 日多地暴雪、铁路临时停运",
-          "summary": "中央气象台续发暴雪、低温与冰冻预警，湖北湖南等地大到暴雪，长三角多条铁路区段临时停运。",
-          "url": "https://x.com/search?q=%E6%9A%B4%E9%9B%AA%20%E9%A2%84%E8%AD%A6%20%E9%93%81%E8%B7%AF%E5%81%9C%E8%BF%90&f=live"
+          "title": "快手可灵 Kling 4.5 Preview 上线",
+          "summary": "单次最长生成 45 秒、提示词上限 16000 tokens，对白语言扩到 26 种，新增 480p 样片试拍再转 1080p。",
+          "url": "https://x.com/search?q=%E5%8F%AF%E7%81%B54.5%20Kling&f=live"
         },
         {
-          "title": "王兴连卖 8 天理想套现约 1.06 亿美元，黄峥拟减持拼多多",
-          "summary": "王兴12月1–10日卖出理想约1866.82万股套现约1.06亿美元；黄峥关联主体拟出售95万份拼多多 ADS，仅为意向未必成交。",
-          "url": "https://x.com/search?q=%E7%8E%8B%E5%85%B4%20%E5%87%8F%E6%8C%81%20%E7%90%86%E6%83%B3%20%E9%BB%84%E5%B3%A5&f=live"
+          "title": "字节 Seed3D 3.0 发布",
+          "summary": "新一代 3D 生成大模型，最高 4K 几何/8K 纹理分辨率、五档几何精度，支持多视角参考图与部件级精修，已在即梦上线。",
+          "url": "https://x.com/search?q=Seed3D%203.0%20%E5%AD%97%E8%8A%82&f=live"
         },
         {
-          "title": "iPhone Duo 销量破 57 万台，古尔曼曝 2027 年苹果史上最大新品潮",
-          "summary": "数码博主数据称折叠屏 iPhone Duo 累计销量约57.07万台；古尔曼称苹果2027年计划推出史上最多新机。",
-          "url": "https://x.com/search?q=iPhone%20Duo%20%E9%94%80%E9%87%8F%20%E5%8F%A4%E5%B0%94%E6%9B%BC&f=live"
+          "title": "跨境两条硬截止同周亮出",
+          "summary": "速卖通发俄订单自莫斯科时间 12 月 18 日零时起只认平台物流 4PL；亚马逊对大疆、微软、联想、牧田四品牌卖家做货源溯源，12 月 22 日前补不齐发票与供应商链路即强制停售。",
+          "url": "https://x.com/search?q=%E4%BA%9A%E9%A9%AC%E9%80%8A%20%E5%93%81%E7%89%8C%E6%BA%AF%E6%BA%90%20%E9%80%9F%E5%8D%96%E9%80%9A%20%E4%BF%84%E7%BD%97%E6%96%AF%204PL&f=live"
         },
         {
-          "title": "Sam Altman：6.3 Astra 能造复杂软件、发现新数学，还能点龙虾沙拉",
-          "summary": "Altman 称 GPT-6.3 Astra 能创建复杂软件、发现新数学、自动化无聊工作、控制机器人，甚至点一份龙虾沙拉。",
-          "url": "https://x.com/sama/status/2131870791688175710"
+          "title": "Guillermo Rauch（Vercel CEO）：没碰过代码的人已在做出惊人的东西",
+          "summary": "他称当下是软件工程真正的诞生期，工程本质是把客户体验做到位、规模化交付，专注 ship。",
+          "url": "https://x.com/rauchg/status/2132198167341109454"
         },
         {
-          "title": "Dan Shipper：把 Astra 持久模式可视化",
-          "summary": "同一重写烂代码库任务在 high、xhigh 与 persistent 三档下的执行过程对比可视化。",
-          "url": "https://x.com/danshipper/status/2131880392089075846"
+          "title": "Aaron Levie（Box CEO）：创意行业将被 Agent 重塑",
+          "summary": "最高质量内容能以零头成本和时间产出，每个想法可即时原型、迭代数百个版本，但有品味的专家仍最占便宜。",
+          "url": "https://x.com/levie/status/2132346105824502059"
         },
         {
-          "title": "Garry Tan：模型只是超智能的核心引擎",
-          "summary": "模型本身只是超智能的核心引擎，把它周围的机制接线好仍然有魔力，脚手架与系统设计决定上限。",
-          "url": "https://x.com/garrytan/status/2131862450823905352"
+          "title": "Garry Tan（YC CEO）：你仍有护城河",
+          "summary": "护城河是品味、能动性、个人与公司的「大脑」、自己的 skill 文件、对 Agent 输出的确定性测试，应该做自己的 gstack、用 gbrain。",
+          "url": "https://x.com/garrytan/status/2132175412239483178"
         },
         {
-          "title": "Aditya Agarwal：开源模型被使用，闭源模型被付费",
-          "summary": "转报告提炼：Open Models get used, Closed Models get paid，用量与收入分布不在同一边。",
-          "url": "https://x.com/adityaag/status/2131796031075680326"
+          "title": "Amjad Masad（Replit CEO）：「自愈软件」时代",
+          "summary": "全球关键基础设施跑在老旧软件上，AI 正在改变软件经济学，天平最终倒向网络防御方。",
+          "url": "https://x.com/amasad/status/2132195021084610570"
         },
         {
-          "title": "Nikunj Kothari：回父母家一小时，最新模型修好全屋网络",
-          "summary": "一小时内找出坏网线提速3倍、优化全部网络设置，还给两台电视去臃肿改 UX。",
-          "url": "https://x.com/nikunj/status/2131728344714772732"
+          "title": "Peter Yang：用 GPT-6.3 Astra Ultra 持久模式复刻 GTA 6 预告片",
+          "summary": "复刻 4 个镜头约 1 小时工作、只用了 3% 的 Pro 额度，人物仍有点僵但比上一版好很多。",
+          "url": "https://x.com/petergyang/status/2132254033054498842"
         },
         {
-          "title": "播客：No Priors《Devin 如何在 2 年做到 13 亿美元》",
-          "summary": "Cognition CEO Scott Wu 谈智能体 AI，坚信 Devin 某天会取代他当 CEO，组织应该按5倍去想。",
-          "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo"
+          "title": "Zara Zhang：哈佛计算机科学专业人数下降 25%",
+          "summary": "哈佛计算机科学专业人数 2025 到 2026 年下降 25%，哲学专业人数反而在增长（引 Harvard Magazine）。",
+          "url": "https://x.com/zarazhangrui/status/2132319249083588905"
         }
       ]
     },
@@ -110,79 +155,79 @@
       "title": "国际新闻",
       "items": [
         {
-          "title": "「听特朗普说、微笑、离开」：迈阿密 G20 的浮华与低预期",
-          "summary": "金融时报称12月14—15日 Doral G20 浮华而预期低迷，乌克兰与伊朗两场战争已盖过经济议程。",
-          "url": "https://echolotnews.com/en/source/ft_world?days=7"
+          "title": "「现在就停止杀戮」，Burnham 在 G20 向普京喊话并暗示谈判",
+          "summary": "英国首相 Andy Burnham 在迈阿密 G20 称英国将「无论多久」站在乌克兰一边，但不寻求俄罗斯的「战略失败」，被解读为可谈判解决的信号。",
+          "url": "https://www.thetimes.com/uk/politics/article/burnham-g20-putin-russia-defeat-3fvllkdss"
         },
         {
-          "title": "中美 AI 对话在习特迈阿密会面前陷入停滞",
-          "summary": "金融时报称中美 AI 对话停滞，两人预计12月15日晚共进晚宴，议题包括延长1月10日到期的贸易休战。",
-          "url": "https://www.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral?cid=external-feeds_iluminar_meta"
+          "title": "Burnham 在 G20 推动 AI 协议，但称让美国和中国加入将是「挑战」",
+          "summary": "他争取各国签署全球 AI 安全标准「Manchester Compact」，并警告世界可能数月、甚至数周内面临危险的 AI 事件。",
+          "url": "https://www.thetimes.com/uk/politics/article/burnham-warns-dangerous-ai-incident-could-be-weeks-away-2ms0fnmzm"
         },
         {
-          "title": "普京的战争正在摧毁俄罗斯",
-          "summary": "经济学人12月12日封面称炼油厂燃烧、普通人排队买汽油，明年只会更糟。",
-          "url": "https://shop.onlinebookshop.pk/products/the-economist-magazine?variant=41505001340986"
+          "title": "中国西北强震至少 62 人死亡，救援在严寒中大体完成搜索",
+          "summary": "12 月 14 日凌晨甘肃会宁县强震至少 62 人死亡、120 余人受伤，震级中国官方称 5.8 级、美国地质调查局称 5.4 级。",
+          "url": "https://www.wcmu.org/national-world-news/2026-12-14/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-largely-complete-their-search"
         },
         {
-          "title": "中国司法体系出现令人意外而受欢迎的转变",
-          "summary": "经济学人本期重点社论之一，检索仅确证标题与版面位置，付费墙内论据未取得。",
-          "url": "https://intellicurious.com/2026/12/10/the-economist-magazine-december-12-2026/"
+          "title": "美国与印度在 G20 期间签署贸易协议",
+          "summary": "两国 12 月 14 日在佛罗里达 Doral 的 G20 会议间隙签署贸易协议，特朗普宣称是「5000 亿美元」协议，该数字 Reuters 未确认。",
+          "url": "https://www.reuters.com/world/india/us-india-sign-trade-deal-2026-12-14/"
         },
         {
-          "title": "芯片担保的 AI 债务交易突破 2000 亿美元",
-          "summary": "金融时报称芯片担保 AI 债务超2000亿美元，贷款方可能面临芯片贬值风险。",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-14/"
+          "title": "特朗普称土耳其在承诺处置俄罗斯导弹后，美国正谈判出售 F-35",
+          "summary": "特朗普称土耳其想购买大量 F-35、双方正在谈判，并重申土耳其已同意处置俄制 S-400 防空系统，但拒绝说明去向。",
+          "url": "https://www.reuters.com/world/middle-east/trump-says-turkey-wants-buy-large-number-f-35s-talks-ongoing-2026-12-14/"
         },
         {
-          "title": "亚洲股市靠科技股反弹走高，美债走软",
-          "summary": "彭博称亚洲股市在科技股反弹下上涨、美债小幅走软，油价徘徊在8月以来低位附近。",
-          "url": "https://www.satuarah.ai/edukasi/en/asian-stocks-rise-treasuries-slip-what-it-means-for-gold-and-the-dollar"
+          "title": "伊朗下令打破美国海军封锁，称美舰靠近将被打击",
+          "summary": "伊朗最高国家安全委员会秘书 Mohsen Rezaei 称已下令武装部队在美国军舰靠近到一定距离时予以打击，但未说明距离。",
+          "url": "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/"
         },
         {
-          "title": "El Niño 为东南亚数据中心热潮再蒙阴影",
-          "summary": "柔佛—新加坡—巴淡走廊6.6GW容量中4.7GW在建或规划，干旱将收紧用水许可并延误工期。",
-          "url": "https://ai.zhiliao168.com/en/article/2026/12/el-nino-water-risk-southeast-asia-datacenter-4-7gw/"
+          "title": "朝鲜将修订核武建设计划，并点名日本为目标",
+          "summary": "朝鲜计划因美国、韩国和日本军事威胁上升而修订核武建设目标，劳动党高级官员金正植警告日本已使自己成为目标。",
+          "url": "https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/"
         },
         {
-          "title": "Exxon 将批准 450 亿美元 LNG 扩张，意在成为全球天然气「强者」",
-          "summary": "Exxon 将在数周内批准莫桑比克与巴布亚新几内亚两座大型 LNG 厂，投资近450亿美元。",
-          "url": "https://www.reuters.com/business/energy/exxon-approve-major-lng-plants-mozambique-papua-new-guinea-ft-reports-2026-12-13/"
+          "title": "Oracle 称提前完成 OpenAI 数据中心项目，提振投资者前景",
+          "summary": "Oracle 第二季度营收增长 38% 至 221 亿美元，公司称已完成得克萨斯州 Abilene 的 AI 数据中心园区并提前交付云容量。",
+          "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
         },
         {
-          "title": "英国游说 NATO 扩大国防支出定义",
-          "summary": "英国正与 NATO 谈判扩大军事支出定义，以规划2035年达到 GDP 3.5% 的目标路径。",
-          "url": "https://www.reuters.com/world/britain-lobbies-nato-broaden-definition-defence-spending-ft-reports-2026-12-13/"
+          "title": "亚洲股市跌至近三周低点，Oracle 未能缓解 AI 担忧",
+          "summary": "MSCI 除日本外亚太指数跌 1.4% 至 11 月 25 日以来最低，Nvidia 与华尔街隔夜受挫，美元与美国国债因避险需求上涨。",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/"
         },
         {
-          "title": "以色列新总理 Eisenkot 预计本月在佛罗里达会见特朗普，Netanyahu 称重返权力「才刚刚开始」",
-          "summary": "Eisenkot 预计12月20日后一周会见特朗普，承诺履行停滞的加沙和平计划。",
-          "url": "https://www.reuters.com/world/us/israels-eisenkot-expected-meet-trump-florida-this-month-official-says-2026-12-13/"
+          "title": "BP 以 36 亿美元出售北海资产",
+          "summary": "BP 将北海业务售予 Serica Energy，结束其在英国 60 余年的油气生产，Serica 将支付 24.5 亿美元现金、另有最高 11.5 亿美元或有对价。",
+          "url": "https://www.thetimes.com/business/companies-markets/article/bp-sells-north-sea-assets-in-36bn-deal-phwph57gn"
         },
         {
-          "title": "塞尔维亚开始三天全国哀悼，炸药厂爆炸死亡数字仍有分歧",
-          "summary": "Prva Iskra 炸药厂爆炸后全国哀悼三天，Reuters/AP 报至少11人死亡，另有汇总称13人未同步确认。",
-          "url": "https://www.alltop.com/source/guardian-world"
+          "title": "David Lisnard 的崛起正在颠覆法国总统选战",
+          "summary": "戛纳市长 David Lisnard 在多项民调中升至第三，仅次于 Marine Le Pen 与 Jean-Luc Mélenchon，里昂首场大型集会吸引 1 万至 1.5 万名支持者。",
+          "url": "https://www.lemonde.fr/en/politics/article/2026/12/14/french-presidential-election-cannes-mayor-rides-poll-momentum-at-first-rally_6803161_5.html"
         },
         {
-          "title": "Mar-a-Lago 的牟利者与一场 Medicaid 欺诈丑闻的涟漪",
-          "summary": "纽约客12月14日刊三大报道：Mar-a-Lago 影响力市场、哥伦布 Medicaid 欺诈、Stephen Miller 的权力。",
-          "url": "https://www.newyorker.com/magazine/2026/12/14/a-medicaid-fraud-scandal-ripples-through-a-community"
+          "title": "加拿大与印度达成协议，将削减或取消 95% 贸易的关税",
+          "summary": "两国结束全面经济伙伴关系协定谈判，目标到 2030 年将双边贸易额增至 700 亿加元，计划明年正式签署。",
+          "url": "https://www.barchart.com/story/news/9255269/canada-and-india-reach-free-trade-deal-as-modi-echoes-carneys-davos-message"
         },
         {
-          "title": "澳大利亚纪念 Bondi 枪击一周年，呼吁团结",
-          "summary": "悉尼 Bondi 救生员举桨致意、国旗降半旗，纪念一年前致16人死亡的光明节枪击案。",
-          "url": "https://www.reuters.com/world/asia-pacific/australia-marks-anniversary-deadly-bondi-shooting-with-tributes-calls-unity-2026-12-14/"
+          "title": "以色列军方称打击黎巴嫩东部 Hezbollah 基础设施",
+          "summary": "以色列军方称打击了黎巴嫩东部 Bekaa 地区一处其称被 Hezbollah 使用的地下基础设施，此时距总理 Gadi Eisenkot 上任仅数日。",
+          "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-hezbollah-infrastructure-eastern-lebanon-2026-12-14/"
         },
         {
-          "title": "中国西北部地震致 14 人死亡",
-          "summary": "Reuters 援引新华社：甘肃5.8级地震致14人死亡，与会宁县政府数字一致。",
-          "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
+          "title": "Apple 无限期推迟部分 AI 智能手表功能发布，彭博社报道",
+          "summary": "Apple 因隐私影响担忧，无限期推迟其智能手表上基于 AI 的聆听与对话分析功能发布。",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-indefinitely-delays-launch-some-ai-powered-smartwatch-features-bloomberg-2026-12-14/"
         },
         {
-          "title": "油价自四个月低点反弹，市场担忧胡塞武装进一步袭击",
-          "summary": "Brent 原油涨0.8%至每桶85.42美元，投资者对胡塞武装袭击沙特保持谨慎。",
-          "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/"
+          "title": "英格兰社会照护「根本存在缺陷」，Louise Casey 报告严厉批评",
+          "summary": "报告警告英格兰成人社会照护体系已崩坏、功能失调，七分之一 65 岁以上人群一生照护费用至少 10 万英镑，最终建议将于 2027 年夏季提出。",
+          "url": "https://www.thetimes.com/uk/politics/article/louise-casey-interview-social-care-funding-6ngzs72gz"
         }
       ]
     },
@@ -191,34 +236,34 @@
       "title": "运动营养科学",
       "items": [
         {
-          "title": "大热量缺口下，抗阻训练保住的是力量，不只是瘦体重",
-          "summary": "替尔泊肽40周试验中训练组瘦软组织少丢约1.09kg且力量涨10.7%–17.5%，不练组力量反而下跌。",
-          "url": "https://www.healio.com/news/endocrinology/20261204/resistance-training-may-preserve-lean-mass-for-older-adults-using-tirzepatide"
+          "title": "每组 10 次 vs 20 次：同卵双胞胎试验也没分出胜负",
+          "summary": "7 对同卵双胞胎 13 周试验中 10 次组去脂体重平均 +1.76 kg、20 次组 −0.21 kg，但所有组间可信区间都跨过零，既不能说 10 次更好也不能说两者等效。",
+          "url": "https://doi.org/10.1186/s13102-026-02343-y"
         },
         {
-          "title": "减脂期高蛋白保肌：效果真实但比想象小，配合训练才放大",
-          "summary": "33项试验荟萃：高蛋白多保0.26kg去脂体重，配合运动扩大到0.49kg，试验剂量仍低于2.0g/kg。",
-          "url": "https://nutrition-evidence.com/article/577136/a-higher-dietary-protein-intake-preserves-fat-free-mass-during-energy-restriction-induced-weight-loss-in-individuals-with-overweight-or-obesity-a-systematic-review-meta-analysis-and-meta-regression"
+          "title": "晚餐换成 200 kcal 代餐：多掉的体重里，肌肉占了大头",
+          "summary": "39 名超重年轻女性 8 周试验中代餐组比只运动组多减体重 2.52 kg，但去脂体重也多掉 1.46 kg、骨骼肌多掉 0.88 kg。",
+          "url": "https://www.mdpi.com/2072-6643/18/24/4200"
         },
         {
-          "title": "膝前痛康复：足踝训练作辅助可能减痛，但证据还不稳",
-          "summary": "10项随机研究综述显示加足踝训练疼痛多降约2.12分，但保守统计区间跨过零，获益尚未确立。",
-          "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1981762/full"
+          "title": "姜黄素＋抗阻训练增肌更多？单项小试验，未证实",
+          "summary": "18 人 12 周双盲试验中姜黄素组骨骼肌量与力量增幅大于安慰剂，但每组只有 9 人且系统综述证据确定性为低到极低。",
+          "url": "https://greenmedinfo.com/abstracts/curcuma-longa-supplementation-during-resistance-training-muscle-strength-cortisol-and-cytokine-responses-in-a-randomized-double-blind-placebo-controlled-trial"
         },
         {
-          "title": "一夜没睡：跑姿变「省力」，但力竭来得早 13%",
-          "summary": "一夜剥夺睡眠后步频降低、负荷向膝转移，代谢功率更低但力竭时间缩短13.2%。",
-          "url": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0000000000004081~one-night-of-acute-sleep-deprivation-alters-running"
+          "title": "训中喝蛋白：吃饱了再练，加了也没用",
+          "summary": "17 名年轻男性在训前吃过轻食、练后也喝蛋白的前提下，训中喝蛋白＋碳水与等热量纯碳水相比肌纤维厚度、去脂体重、力量均无组间差异。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42514376/"
         },
         {
-          "title": "Texas A&M 12 周试验：45–65 岁每天 10g 肌酸，不训练组瘦体重也 +约 1.1kg",
-          "summary": "64人试验中不训练吃肌酸组瘦体重增约1.1kg，但含水分、样本小，剂量为10g/天。",
-          "url": "https://www.fitdemocracy.com/insights/creatine-muscle-strength-midlife"
+          "title": "长肌长半程、中等强度增肌效果与全程大重量无差异",
+          "summary": "45 人 8 周膝伸试验中长肌长半程（55% 1RM）与全程（80% 1RM）肌厚度增长无差异且都优于短肌长半程，局限为单关节、新手样本。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42392615/"
         },
         {
-          "title": "酵母蛋白全天蛋白合成与乳清无显著差异，胶原蛋白垫底",
-          "summary": "13人交叉试验显示酵母与乳清无显著差异、胶原显著劣于乳清，样本小且有行业关联。",
-          "url": "https://drgymbro.com/article/collagen-loses-yeast-protein-matches-whey-trial"
+          "title": "高蛋白伤肾？JISSN 二次分析未见组间显著差异",
+          "summary": "44 名有训练经验的年轻男性 3.2 vs 1.6 g/kg、16 周，肾相关血液指标组间比较全部不显著，但样本小、周期短、没直接测肾损伤。",
+          "url": "https://doar.bio/blog/high-protein-diet-kidneys-strength-training"
         }
       ]
     },
@@ -227,29 +272,29 @@
       "title": "其他精选",
       "items": [
         {
-          "title": "美国 CBP 无限期暂停非邮政渠道 800 美元以下 de minimis 豁免",
-          "summary": "800美元以下货物须走正式报关，靠 T86 快速清关的低价专线模式清关成本与时效同步上升。",
-          "url": "https://aitosea.ai/daily-reports/2026-12-14"
+          "title": "亚马逊美国站 FBM 退货 12 月 18 日起须给预付面单；2027 年 2 月 1 日起仓储费改按库龄阶梯计",
+          "summary": "FBM 退货除大件外必须提供预付退货面单、7 个自然日内上传；仓储费按库龄阶梯为 0–180 天 $0.78、181–270 天 $2.78、271–365 天 $6.68/立方英尺/月。",
+          "url": "https://www.yunlogin.com/news/6243"
         },
         {
-          "title": "亚马逊捆绑新规 2027 年 1 月 11 日生效：单 ASIN 实体捆绑须原厂/品牌包装",
-          "summary": "自组组合将被停售，豁免靠品牌授权书、礼品/相机类目或 Virtual Bundles，通知后有30天整改期。",
-          "url": "https://blog.goharpy.com/2026/12/amazons-new-bundle-rule-switches-on.html"
+          "title": "亚马逊「仅退款」被滥用出现 0 元购",
+          "summary": "已有卖家遭遇买家 0 元购致货款损失且退货率上升，建议排查退款设置、高客单品类保留退货要求，此为卖家个案转述、发生率未证实。",
+          "url": "https://aitosea.ai/daily-reports/2026-12-15"
         },
         {
-          "title": "PSP Audioware 复刻 PSP N2O v1.1：半模块化多效果",
-          "summary": "4槽位19种算法可串/并/反馈路由，新增 VST3 与 A/B 对比，12月27日前首发价69美元需 iLok。",
-          "url": "https://sonicstate.com/news/2026/12/14/psp-audioware-reintroduces-psp-n2o-/"
+          "title": "Level Mirror 12 月 14 日发布：给任意插件链做电平匹配 A/B，1 月 10 日前免费",
+          "summary": "一对插件按最近 3 秒播放内容把后级电平对齐到前级，零延迟、AU/VST3/AAX，1 月 10 日前免费、之后 $13 一次性。",
+          "url": "https://www.production-expert.com/production-expert-1/level-matches-before-and-after-any-plugin-chain-free-until-10-january"
         },
         {
-          "title": "工作记忆的「回溯提示」跨材料跨呈现方式都有效",
-          "summary": "PsyArXiv 预印本四实验显示 retro-cue 让被提示项变好、未提示项变差，未经同行评审。",
-          "url": "https://www.psyarxiv.org/preprint/xsauq/v1"
+          "title": "bioRxiv 预印本：「测试效应」的机制可能是时间预测误差",
+          "summary": "预印本提出无反馈测试中的时间预测误差是测试效应机制，模型与神经证据支持，但未经同行评审、结论当假说看。",
+          "url": "https://searchbiorxiv.org/record/biorxiv%3A10.64898%2F2026.12.02.770731/testing-causes-prediction-errors-that-expand-hippocampal-representations"
         },
         {
-          "title": "坐飞机辐射到底多少——美国东西海岸往返约 0.07 mSv，低于一次胸片",
-          "summary": "Attia 团队量级表显示普通旅客飞行辐射小到可忽略，真正累积的是机组人员。",
-          "url": "https://r.slax.com/b/f89db9d7-113c-484f-af9d-f2fe268d851b"
+          "title": "Huberman 新一期（哈佛 Daniel Lieberman）：睡眠最优点约 7 小时、追踪数据本身会制造焦虑",
+          "summary": "人群数据 U 型曲线底部约在 7 小时、个体差异很大，并提出 orthosomnia——睡眠追踪数据放大焦虑、反过来恶化睡眠。",
+          "url": "https://www.gnoup.com/articles/huberman-daniel-lieberman-mismatch-exercise-bones-back/"
         }
       ]
     }
