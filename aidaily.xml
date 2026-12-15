@@ -20,7 +20,73 @@
       <itunes:category text="Tech News" />
     </itunes:category>
     <itunes:category text="Technology" />
-    <lastBuildDate>Wed, 09 Dec 2026 03:35:59 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:35:47 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-15 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最大的讯号是模型能力与部署成本正在同时往极端跑，前沿模型如 GPT-6.3 Astra 支援长时间自主推理与原生音影理解，正式进入「长任务自主」阶段；同时开源与推论效率也在反攻，Cloudflare 的 Infire、llama.cpp 针对旧 GPU 的优化，以及 DeepSeek V4.1 Flash 上线，显示「便宜、能跑」正与「更强」并行发展；此外 Agent 落地也开始出现具体实证数字，像是资安院用 Claude Opus 5.5 低成本挖洞修补，以及 Qodo 与 CodeRabbit 并用大幅降低程式码审查漏检率。</p><p><b>今日重点：</b><br>• <b>OpenAI 推出 GPT-6.3 Astra，支援 24 小时持续推理与原生影音理解</b> (iThome): GPT-6.3 Astra支援24小时持续推理与原生影音理解，API价格维持输入8美元/输出40美元每百万token不变。<br>• <b>Cloudflare 开源 Rust AI 推论引擎 Infire，支援多 GPU 分散推论</b> (iThome): Cloudflare开源Rust推论引擎Infire，8张H200下输出吞吐量比SGLang高14%，多GPU部署可拿来测试。<br>• <b>DeepSeek V4.1 Flash 1214 在 AI Gateway 上线</b> (Vercel Blog): DeepSeek V4.1 Flash 1214在Vercel AI Gateway上线，新增并行工具呼叫，用`deepseek/deepseek-v4.1-flash-1214`即可接入代理工作流。<br>• <b>llama.cpp 版本 b13269 更新</b> (llama.cpp Releases): llama.cpp新版为Maxwell/Pascal/Volta等旧NVIDIA GPU做conv2d优化，效能提升5-30倍，用旧卡跑推论的团队可直接升级受益。<br>• <b>资安院实测 Claude Code 挖掘 API 漏洞，14 次指令 8 小时完成修补</b> (iThome): 用Claude Opus 5.5跑14次指令、8小时挖出API漏洞并修补完成，单一严重漏洞成本约台币150元，附提示词范例可直接套用。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-15.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-15-audio</guid>
+      <pubDate>Tue, 15 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-15.mp3" length="2533248" type="audio/mpeg" />
+      <itunes:duration>2:38</itunes:duration>
+      <itunes:summary><![CDATA[今天最大的讯号是模型能力与部署成本正在同时往极端跑，前沿模型如 GPT-6.3 Astra 支援长时间自主推理与原生音影理解，正式进入「长任务自主」阶段；同时开源与推论效率也在反攻，Cloudflare 的 Infire、llama.cpp 针对旧 GPU 的优化，以及 DeepSeek V4.1 Flash 上线，显示「便宜、能跑」正与「更强」并行发展；此外 Agent 落地也开始出现具体实证数字，像是资安院用 Claude Opus 5.5 低成本挖洞修补，以及 Qodo 与 CodeRab]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-14 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最值得留意的是轻量化与可落地部署成为主旋律，而非又一个跑分破纪录的旗舰模型。第一条主线是「小而能用」的模型持续扩散：阿里巴巴 Qwen3.5-2B 把多模态与长上下文塞进 1.13GB，可在笔电跑；Grafana Labs 用 Qwen3.8-27B 微调出专攻可观测性的 O11y-1 Flash，效能逼近大其 20–100 倍的模型，说明垂直领域微调小模型正在取代通用大模型的场景。第二条主线是部署工具链成熟：llmfit 能一条指令配对硬体与可跑的量化模型，另有文章把 MoE 模型的 VRAM 需求与 vLLM 参数算清楚，对选型云端 GPU 或本地卡的工程师很实用。</p><p><b>今日重点：</b><br>• <b>阿里巴巴 Qwen3.5-2B 在 1.13 GB 内整合视觉与 26.2 万标记上下文</b> (AlphaSignal): Qwen3.5-2B 支援26.2万标记上下文、4位量化后仅1.13GB，笔电或边缘装置可直接跑多模态推论。<br>• <b>llmfit：一条指令找出硬体能跑的开源 LLM</b> (GitHub Trending): llmfit 一条指令侦测硬体并推荐相容量化模型，新增Kubernetes丛集模式，省去手动试错选模型的时间。<br>• <b>HashiCorp 发现内部开发系统遭不正存取、HCP Terraform 云服务被攻击</b> (Publickey): HashiCorp CI系统遭入侵、HCP Terraform被不正存取，用Terraform的团队应检查活动日志并改用官方通道取得provider。<br>• <b>Grafana Labs 公开 Grafana O11y-1 Flash 开源 AI 模型</b> (Publickey): Grafana以Qwen3.8-27B微调出O11y-1 Flash，效能追上大20-100倍模型，可本地离线部署做AIOps查询与事件调查。<br>• <b>Qwen3-30B-A3B 与 Qwen3-235B-A22B 的 MoE VRAM 计算与云端GPU选型</b> (Qiita (LLM)): Qwen3-235B-A22B INT4仍需132GB记忆体，实际选GPU前可用这份VRAM估算表避免租错云端卡型。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-14.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-14-audio</guid>
+      <pubDate>Mon, 14 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-14.mp3" length="2684544" type="audio/mpeg" />
+      <itunes:duration>2:48</itunes:duration>
+      <itunes:summary><![CDATA[今天最值得留意的是轻量化与可落地部署成为主旋律，而非又一个跑分破纪录的旗舰模型。第一条主线是「小而能用」的模型持续扩散：阿里巴巴 Qwen3.5-2B 把多模态与长上下文塞进 1.13GB，可在笔电跑；Grafana Labs 用 Qwen3.8-27B 微调出专攻可观测性的 O11y-1 Flash，效能逼近大其 20–100 倍的模型，说明垂直领域微调小模型正在取代通用大模型的场景。第二条主线是部署工具链成熟：llmfit 能一条指令配对硬体与可跑的量化模型，另有文章把 MoE 模型的 VR]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-13 AI 晨报快递</title>
+      <description><![CDATA[<p>OpenAI 发布 GPT-6.3 Astra 是今天最大的事：在 programming、视觉设计与工程任务上赢过 Gemini 4 Neon 和 Claude Fable 5.2，成本却只要对手的十分之一，还加入动作与声音感知，并将 Plus/Pro/Business 额度调高三倍，等于把旗舰能力下放给更多开发者。第二条主线是 Agent 工程基础设施加速成熟：LangGraph 与 SDK 同步弃用旧版 streaming API，Google Colab MCP 伺服器让 Claude Code、Gemini CLI 可操作云端 GPU，Vercel AI SDK 也连发多个 provider 修补版本，显示工具链正从「能跑」走向「稳定可维运」。</p><p><b>今日重点：</b><br>• <b>OpenAI 推出 GPT-6.3 Astra：新一代旗舰模型</b> (OpenAI News): GPT-6.3 Astra 程式码迁移基准达 89.6%且成本仅竞品十分之一，API 速度提升25%，适合评估换模型降本。<br>• <b>LangGraph 1.3.3 版本发布</b> (LangGraph Releases): LangGraph 1.3.3 弃用 v3 event streaming 并修复非同步执行绪 bug，用此框架的开发者需检查程式码相依性。<br>• <b>LangGraph SDK 0.4.17 版本发布</b> (LangGraph Releases): LangGraph SDK 0.4.17 弃用 client.threads.stream()，呼叫此 API 的专案需提前改用新串流方式避免中断。<br>• <b>@ai-sdk/zai@3.0.69  发布</b> (Vercel AI SDK Releases): @ai-sdk/zai 3.0.69 更新底层 provider-utils 与 openai-compatible 依赖，用 Vercel AI SDK 串接 Zai 的专案建议同步升级。<br>• <b>@ai-sdk/xai@5.0.62 发布</b> (Vercel AI SDK Releases): @ai-sdk/xai 5.0.62 更新 provider-utils 依赖，使用 Vercel AI SDK 接 xAI 模型的开发者可一并升级确保相容。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-13.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-13-audio</guid>
+      <pubDate>Sun, 13 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-13.mp3" length="2334720" type="audio/mpeg" />
+      <itunes:duration>2:26</itunes:duration>
+      <itunes:summary><![CDATA[OpenAI 发布 GPT-6.3 Astra 是今天最大的事：在 programming、视觉设计与工程任务上赢过 Gemini 4 Neon 和 Claude Fable 5.2，成本却只要对手的十分之一，还加入动作与声音感知，并将 Plus/Pro/Business 额度调高三倍，等于把旗舰能力下放给更多开发者。第二条主线是 Agent 工程基础设施加速成熟：LangGraph 与 SDK 同步弃用旧版 streaming API，Google Colab MCP 伺服器让 Claude ]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-12 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最值得留意的是模型能力评估的分水岭：Mozilla 用 OpenAI GPT-6 Cyber 在三周内揪出 146 个 Firefox 漏洞，证明 AI 已能独立承担安全检测这类高技术门槛任务；Anthropic 也罕见上修风险评级，显示 Model 7 已强到让内部评估信心下降。第二条主线是便宜且堪用的国产替代：微软 MAI Code 2.1 在程式代理基准追平 GPT-6.2 Astra，成本仅十分之一，加上 Liquid AI d1.3、GPT-6.3 Astra 大幅降价，显示价格战已打到推理成本而非纯能力。</p><p><b>今日重点：</b><br>• <b>Anthropic 更新对齐与 AI 研发风险评估报告</b> (Anthropic News): Anthropic将错误对齐灾难风险从极低升级为低，因模型7能力超越评估信心，正延后下一代预训练至1月加强防护。<br>• <b>Mozilla 用 GPT-6 Cyber 发现 146 个 Firefox 漏洞</b> (OpenAI News): Mozilla用GPT-6 Cyber三周揪出146个Firefox漏洞含17高风险，Agent化安全测试流程可供资安团队参考。<br>• <b>Claude Managed Agents for Amazon Bedrock（预览）</b> (AWS ML Blog): AWS推出Bedrock托管Agent服务，免写Agent回圈与沙箱基础设施，AWS代管运维让长期自主Agent部署更省事。<br>• <b>微软 MAI Code 2.1 程式开发模型评测成绩翻倍，代理能力追平 GPT-6.2 Astra</b> (iThome): 微软MAI Code 2.1代理评测追平GPT-6.2 Astra（53分），但每任务成本仅0.52美元，是对手十分之一，已上线GitHub Copilot CLI。<br>• <b>【资安周报】AI 威胁密码学、Chrome/Edge 2027 年停止信任 P-256 凭证、NemesIIS 漏洞大规模攻击</b> (iThome): Google与微软订2027年3月起不再信任P-256凭证，AI研究恐已找到ECDLP弱点，PQC转型时程提前，开发团队需提早盘点加密依赖。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-12.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-12-audio</guid>
+      <pubDate>Sat, 12 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-12.mp3" length="2503296" type="audio/mpeg" />
+      <itunes:duration>2:36</itunes:duration>
+      <itunes:summary><![CDATA[今天最值得留意的是模型能力评估的分水岭：Mozilla 用 OpenAI GPT-6 Cyber 在三周内揪出 146 个 Firefox 漏洞，证明 AI 已能独立承担安全检测这类高技术门槛任务；Anthropic 也罕见上修风险评级，显示 Model 7 已强到让内部评估信心下降。第二条主线是便宜且堪用的国产替代：微软 MAI Code 2.1 在程式代理基准追平 GPT-6.2 Astra，成本仅十分之一，加上 Liquid AI d1.3、GPT-6.3 Astra 大幅降价，显示价格战]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-11 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最值得留意的不是新模型，而是基础设施层面的安全与可用性问题正集中爆发：HashiCorp HCP Terraform 因 CI 系统遭入侵导致未经授权存取、服务暂停，影响依赖 Terraform Cloud 的团队；同时台湾资安业者侦测到攻击者已把 AI Agent「ARTEX」接上 NemesIIS 漏洞做自动化批量攻击，16 小时内打穿 45 个组织，显示攻防两端的 AI 化速度都在加快。第二条主线是开源与推理效能的持续内卷：Olmo 新一代 72.6B MoE 模型训练计算量降 70%、食谱全开源，加上 Qwen4-35B MLX 量化让 24GB Mac 就能跑大模型，本地化部署门槛再下探。</p><p><b>今日重点：</b><br>• <b>Google 更新 SynthID Detector 并推出 Verify AI API</b> (Google AI Blog): SynthID Detector 新增 C2PA 验证并推出 Verify AI API 正式版，可检测 OpenAI、NVIDIA、Apple 等多家浮水印，适合做内容验证系统的团队。<br>• <b>Olmo 下一代模型：72.6B 混合专家架构，Google Cloud TPU 训练成功</b> (Hugging Face Blog): Olmo 下一代 72.6B 混合专家模型仅用 3072 颗 TPU v4 训练 17.8 天即达 Olmo 3 32B 水准，计算量降 70%，训练食谱全开源可复现。<br>• <b>Cloudflare Artifacts：3 个月内扩展至 4000 万仓库的经验</b> (Cloudflare Blog): Cloudflare Artifacts 3 个月内扩展到 4000 万仓库、日增 50 万，近即时建立与免费层已 GA，适合做代理驱动开发环境的团队参考架构。<br>• <b>台湾资安厂商侦测 NemesIIS 漏洞攻击：ARTEX AI Agent 自动化攻击浮现</b> (iThome): CVE-2026-142748 NemesIIS 漏洞被 AI 代理 ARTEX 自动化攻击，16 小时内打下 45 个组织、80 台设备，用 IIS 的团队得立刻补洞。<br>• <b>HashiCorp 资安事件延烧至云端，HCP Terraform 遭未经授权存取</b> (iThome): HCP Terraform 云端版因 CI 系统遭入侵而暂停服务，地端版与 Vault 不受影响，用云端版管基础设施的团队需紧盯后续调查。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-11.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-11-audio</guid>
+      <pubDate>Fri, 11 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-11.mp3" length="2760576" type="audio/mpeg" />
+      <itunes:duration>2:53</itunes:duration>
+      <itunes:summary><![CDATA[今天最值得留意的不是新模型，而是基础设施层面的安全与可用性问题正集中爆发：HashiCorp HCP Terraform 因 CI 系统遭入侵导致未经授权存取、服务暂停，影响依赖 Terraform Cloud 的团队；同时台湾资安业者侦测到攻击者已把 AI Agent「ARTEX」接上 NemesIIS 漏洞做自动化批量攻击，16 小时内打穿 45 个组织，显示攻防两端的 AI 化速度都在加快。第二条主线是开源与推理效能的持续内卷：Olmo 新一代 72.6B MoE 模型训练计算量降 70%]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2026-12-10 AI 晨报快递</title>
+      <description><![CDATA[<p>今天最值得留意的不是某个新模型，而是「Agent 部署进入治理与成本现实期」这条主线。Vercel 的 2026 生产环境报告点出关键转折：开源模型 token 占比从 7% 冲到 62%，Agent 支出已逼近九成，Anthropic 的领先优势正在被追平，意味著选模型不再只看能力，成本结构会直接决定架构选择。第二条主线是安全与治理补洞：PydanticAI 连发两版修补高风险漏洞，Eclipse 基金会推出 AI Registry 让企业共享 MCP 元件审查结果，Red Hat AI 3.6 则用沙箱与跨丛集 MaaS 收拢代理人的执行权限，都显示「谁能做什么」正变成硬性基础建设。</p><p><b>今日重点：</b><br>• <b>2026 年生产环境 AI 现况：开源模型主导成本战</b> (Vercel Blog): Vercel AI Gateway 年报：开源模型 token 占比从 7% 冲到 62%，Anthropic 领先幅度已缩一半，选型时可优先比价开源方案。<br>• <b>PydanticAI v1.107.12 版本发布</b> (PydanticAI Releases): PydanticAI CVE-2026-148247 让攻击者透过档案 URL 绕过清理读取未授权档案，用 v1.106.0–1.107.11 或 v2.0.0b6–2.79.0 的专案要立刻升级。<br>• <b>AWS 为 AI 代理改造 IT 基础架构（上）：升级算力与网路，用 DuckDB 重整分析核心</b> (iThome): AWS 宣布以 DuckDB 为分析核心、Athena 查询加速达两倍，并计划两年内部署 200 万颗 GPU，做大规模资料查询的 Agent 团队可评估迁移。<br>• <b>Red Hat AI 3.6 强化 AI 代理安全控管，引进沙箱与跨丛集模型服务</b> (iThome): Red Hat AI 3.6 用 OpenShell 沙箱限制 Agent 读写档案与执行程式权限，企业部署 Agent 前可用这套机制收紧边界。<br>• <b>Eclipse 基金会推出 AI Registry，建立 AI 代理人元件跨组织信任机制</b> (iThome): Eclipse 基金会开源 AI Registry 汇整 1,500+ 个 MCP 伺服器与 Agent 元件的审查结果，可共享核准纪录减少重复安全审查。</p>]]></description>
+      <link>https://aidaily.chiba.tw/d/2026-12-10.html</link>
+      <guid isPermaLink="false">aidaily-2026-12-10-audio</guid>
+      <pubDate>Thu, 10 Dec 2026 03:30:03 +0800</pubDate>
+      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-12-10.mp3" length="2826624" type="audio/mpeg" />
+      <itunes:duration>2:57</itunes:duration>
+      <itunes:summary><![CDATA[今天最值得留意的不是某个新模型，而是「Agent 部署进入治理与成本现实期」这条主线。Vercel 的 2026 生产环境报告点出关键转折：开源模型 token 占比从 7% 冲到 62%，Agent 支出已逼近九成，Anthropic 的领先优势正在被追平，意味著选模型不再只看能力，成本结构会直接决定架构选择。第二条主线是安全与治理补洞：PydanticAI 连发两版修补高风险漏洞，Eclipse 基金会推出 AI Registry 让企业共享 MCP 元件审查结果，Red Hat AI 3.]]></itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2026-12-09 AI 晨报快递</title>
       <description><![CDATA[<p>今天的讯号很一致：Agent 不再只是聊天，而是被塞进决策链的每一环，「谁该用模型、谁该用程式码」成为核心工程问题。多篇日文来源指向同一结论：判断交给 LLM、计算与风险控制交给程式码，才能把不确定性锁在可接受范围。部署面也在补基础设施缺口——独立身份认证、分层沙箱隔离、模型与硬体优化，显示 Agent 规模化后安全边界与推理效能已是标配而非选配。另一条线是合规与成本意识抬头：把审核规则变成 AI 可读的结构化资料，用更省 token 的方式大幅压低 RAG 成本，提醒「省 token、守规则」比堆更大模型务实。建议台湾团队这周挑一个现有 Agent 专案，检查是否还在用共用 API 金钥跑背景任务，并试著把确定性高的子逻辑抽出来用程式码硬编，而非全部丢给模型猜。</p><p><b>今日重点：</b><br>• <b>vLLM v0.35.0 版本发布</b> (vLLM Releases): vLLM v0.35.0 新增 Kimi K3.1 Pro、Tencent HY4 等 15+ 模型支援，GLM-5.3-Flash 在 GB300 吞吐提升 27%，推理部署团队应升级。<br>• <b>Ollama v0.40.22 版本发布</b> (Ollama Releases): Ollama v0.40.22 改进 Qwen4 推理级别与 Metal 效能，本地跑模型的开发者可直接更新取得优化。<br>• <b>app-store-compliance：用 Skill 和 Hook 让 AI 也懂应用商店审核合规</b> (iThome): app-store-compliance 将上架退件规则编码成 JSON 与可执行脚本，接 Claude Code／Codex 做 App 开发时能自动挡下合规地雷。<br>• <b>Meta Muse AI 购物助手登台德国，媒体集团推AI Agent助客户决策</b> (INSIDE): Meta Muse 购物助手 12/7 起于德国上线并串接 PayPal 完成交易，示范 Agent 工具呼叫与金流权限管理的实战设计。<br>• <b>SageMaker HyperPod EKS 在 Studio 新增训练、部署、可观测能力</b> (AWS ML Blog): SageMaker Studio 直接整合 HyperPod 训练提交、部署与可观测工具，用 AWS 训练大型模型的团队可省去跨工具切换。</p>]]></description>
@@ -250,72 +316,6 @@
       <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-16.mp3" length="2468736" type="audio/mpeg" />
       <itunes:duration>2:34</itunes:duration>
       <itunes:summary><![CDATA[今天真正值得盯紧的是 Fireworks AI 两度遭入侵、客户 API 金钥与 Notion 聊天记录外泄的事件，凡是把金钥或资料交给第三方推论供应商的团队都该立刻检查曝险范围。本地化与稳定化是今天的主线：llama.cpp 发布 v1.0.0，确立 C/C++ API/ABI 语义版本与 GGUF 长期相容性，加上 Whisper large-v3 GGUF 压缩到不到 1GB、Cloudflare 开源轻量无头浏览器 Kitesurf，显示推论基础设施正从实验玩具走向可长期维运的生产元件。]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-15 AI 晨报快递</title>
-      <description><![CDATA[<p>Agent 从「能跑」进化到「可控、可量测、可部署」是今天最明显的讯号。AWS 一口气发四篇 highlight，NVIDIA NeMo Switchyard 按任务复杂度为编码 Agent 挑模型省成本，AgentCore V2 用环境快照做秒级冷启动，显示大厂把执行成本与延迟当核心工程问题处理，而非只谈模型能力。浏览器与执行环境方面，Cloudflare 开源 Kitesurf 让 Agent 浏览器完全跑在 Workers 上，加上 n8n 的沙箱化 Nod、OpenWorker，本地优先、沙箱隔离正成为 Agent 自动化标配设计。评测面则有 Google 的 MKA Benchmark，拿建筑图、临床影像等真实任务考 Agent，结果显示成本效率已和准确率同样重要。</p><p><b>今日重点：</b><br>• <b>在 Amazon Bedrock 上用 NVIDIA NeMo Switchyard 引导编码 Agent 请求</b> (AWS ML Blog): NeMo Switchyard 依任务复杂度为 Claude Code 等编码 Agent 动态选模型，单纯照 token 价格估算无法反映多轮调用真实成本。<br>• <b>Amazon Bedrock AgentCore 执行时快速会话启动架构模式</b> (AWS ML Blog): Bedrock AgentCore V2 用预先快照取代逐次初始化，支援秒级冷启动与缩至零计费，适合长时间运行 Agent 省资源。<br>• <b>Kitesurf 开源——Cloudflare Workers 上的 Agent 浏览器</b> (Cloudflare Blog): Kitesurf 开源（Apache 2.0），整个浏览器引擎跑在 Cloudflare Workers 上，可直接用 Puppeteer 接给 Agent 做网页自动化。<br>• <b>AI Agent 不只看图——Google 推出 MKA Benchmark 直接考专业工作实战</b> (iThome): MKA 基准 200 项实战任务测出 Claude 3.5 Sonnet 57% 达标居首，但 Gemini 4 Carbon 成本仅六分之一，选模型别只看准确率。<br>• <b>Vercel Token Pass 月度额度升至 150 美元</b> (Vercel Blog): Vercel Token Pass 月度额度从 80 美元调到 150 美元、月费不变，用 Kimi、GLM、DeepSeek 等开源模型的团队可直接省成本。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-15.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-15-audio</guid>
-      <pubDate>Sun, 15 Nov 2026 03:30:02 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-15.mp3" length="2616192" type="audio/mpeg" />
-      <itunes:duration>2:44</itunes:duration>
-      <itunes:summary><![CDATA[Agent 从「能跑」进化到「可控、可量测、可部署」是今天最明显的讯号。AWS 一口气发四篇 highlight，NVIDIA NeMo Switchyard 按任务复杂度为编码 Agent 挑模型省成本，AgentCore V2 用环境快照做秒级冷启动，显示大厂把执行成本与延迟当核心工程问题处理，而非只谈模型能力。浏览器与执行环境方面，Cloudflare 开源 Kitesurf 让 Agent 浏览器完全跑在 Workers 上，加上 n8n 的沙箱化 Nod、OpenWorker，本地优先]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-14 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得留意的是 AI Agent 的「生产化」正式进入可观测、可计费、可治理的阶段，不再只是 demo。Google 在 BigQuery 与 Looker 补齐 Agent 可观测性与治理（列级安全、动态遮罩、BigQueryAgentAnalyticsPlugin），AWS 同步补刀：Bedrock AgentCore Runtime V2 将单一工作阶段资源拉到 4 倍、启动时间压到 7% 以内，并推出零配置成本归因，回答每个使用者实际花费。讯号清楚：Agent 落地瓶颈已从「能不能做」转为「能不能管」。</p><p><b>今日重点：</b><br>• <b>llama.cpp v1.0.0：本地 AI 生态的稳定基石</b> (Hugging Face Blog): llama.cpp 发布 v1.0.0，确立语义版本与 API/ABI 稳定性，依赖它做本地推论的专案可放心升级不怕破坏相容性。<br>• <b>AWS 扩充 Amazon Bedrock AgentCore 执行环境，支援大型程式编译与本地模型载入</b> (iThome): Bedrock AgentCore Runtime V2 单一工作阶段提升至 8 vCPU／32GB，启动时间缩至 7% 以内，适合跑大型专案编译或本地模型的 Agent。<br>• <b>Google 跨 BigQuery 和 Looker 推出 AI Agent 可观测性和治理</b> (Google Cloud AI / ML Blog): Google 为 BigQuery／Looker 一方与 ADK、LangGraph 三方 Agent 统一提供可观测性与列级安全控制，上生产前可先接这层监控。<br>• <b>AI Gateway 免费提供 Parallel Decisions 决策模型</b> (Vercel Blog): Parallel 的 Decisions Fast 决策模型在 AI Gateway 上免费用到 2026/11/23，不用另开帐号就能拿即时网路证据做布林／评分判断。<br>• <b>Amazon Bedrock 成本归因与控制：AI 开发工具的FinOps 实践</b> (AWS ML Blog): Bedrock 新增零配置成本归因，可把每次推论追到 IAM 主体并接 Cost Explorer，拿来算出每个使用者的实际花费。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-14.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-14-audio</guid>
-      <pubDate>Sat, 14 Nov 2026 03:30:03 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-14.mp3" length="2484864" type="audio/mpeg" />
-      <itunes:duration>2:35</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得留意的是 AI Agent 的「生产化」正式进入可观测、可计费、可治理的阶段，不再只是 demo。Google 在 BigQuery 与 Looker 补齐 Agent 可观测性与治理（列级安全、动态遮罩、BigQueryAgentAnalyticsPlugin），AWS 同步补刀：Bedrock AgentCore Runtime V2 将单一工作阶段资源拉到 4 倍、启动时间压到 7% 以内，并推出零配置成本归因，回答每个使用者实际花费。讯号清楚：Agent 落地瓶颈已从「能不能做]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-13 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得留意的是决策型（System One）模型正式成为主流战场：Google 发布 Gemini Decision 1，延迟仅150–250毫秒、成本比Flash-Lite便宜5倍，Gemini 4 Hydrogen以十分之一Opus成本登陆Cursor并拿下54.3%分数，显示大厂正把轻量模型推进多智能体架构核心。第二条主线是Agent基础设施的安全与治理：Google标出87%恶意行为、IBM Granite的LLMON几乎消除间接prompt injection、AWS新AgentCore瞄准长时间运行Agent的安全与成本问题。第三条主线是工具链补强，LangGraph、PydanticAI、CrewAI更新子图、审批流程与Temporal整合，LlamaIndex推出ParseBench-2。</p><p><b>今日重点：</b><br>• <b>Google 推出 Gemini 4 Hydrogen 模型：高效执行的轻量级 Agent 模型</b> (Google DeepMind Blog): Gemini 4 Hydrogen 执行速度快 2.5 倍，定价 1.5／7.5 美元，适合取代现有 Agent 执行引擎降成本。<br>• <b>LLMON：LLM 原生标记语言，整合于 Granite 4.1 3B 与 8B</b> (Hugging Face Blog): Granite 4.1 导入 LLMON 标记语言，让间接 prompt injection 成功率降到近零，可套用在小型模型防注入。<br>• <b>使用下一代 AgentCore 执行环境安全高效地运行 Agent</b> (AWS ML Blog): AWS 新一代 AgentCore 执行环境支援长时间运行 Agent，Agent 执行时长每四个月翻倍，部署前先评估安全边界。<br>• <b>Agent 异常检测在公开安全基准上的表现评估</b> (Google AI Developers Blog): Google Agent 异常检测在 5 个基准测出 87% 恶意行为，但长期记忆投毒 18 例仅抓到 4 例，仍需额外防线。<br>• <b>Google 推出生成式介面协定 A2UI 1.0</b> (iThome): Google A2UI 1.0 支援双向函式呼叫，让 Agent 与 App 介面互相操作，可接入 Claude、Gemini 等助理建生成式 UI。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-13.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-13-audio</guid>
-      <pubDate>Fri, 13 Nov 2026 03:30:03 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-13.mp3" length="2571648" type="audio/mpeg" />
-      <itunes:duration>2:41</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得留意的是决策型（System One）模型正式成为主流战场：Google 发布 Gemini Decision 1，延迟仅150–250毫秒、成本比Flash-Lite便宜5倍，Gemini 4 Hydrogen以十分之一Opus成本登陆Cursor并拿下54.3%分数，显示大厂正把轻量模型推进多智能体架构核心。第二条主线是Agent基础设施的安全与治理：Google标出87%恶意行为、IBM Granite的LLMON几乎消除间接prompt injection、AWS新AgentC]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-12 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最大的讯号是「决策」正从LLM生成任务中被独立拆解出来：Google发布Gemini Decisions API，用专门的Decision 1模型在150–250ms内完成工具选择、路由、策略检查，成本仅Flash-Lite的五分之一，与AutoTrust的JEV-35B、Hugging Face的MMDM决策基准同属一条线，显示Agent架构正从「每步呼叫大模型」转向「生成模型＋轻量决策层」分工。第二条主线是安全与可信度补课：Microsoft揭露Lazarus后门可在不重训情况下改写不到10个神经元，使Agent植入恶意指令并通过常规评测，同日MCP官方伺服器（filesystem、git、fetch）也紧急修补六个漏洞，提醒Agent攻击面已从模型扩大到工具链与供应链。</p><p><b>今日重点：</b><br>• <b>Google Gemini 4 Carbon 全面上线，API 费用为 Anthropic 新模型半价</b> (iThome): Gemini 4 Carbon 全面开放，输入输出每百万token 4/20美元，是Anthropic新模型一半，可评估切换成本。<br>• <b>Lazarus 后门：利用休眠神经元植入 AI Agent 恶意指令</b> (Microsoft Research): Lazarus后门只改写不到10个休眠神经元就能让Agent被隐藏触发器操控，还能通过标准安全评估，需加强模型来源验证。<br>• <b>Gemini Decisions API：快速、精准的多模态决策端点</b> (Google AI Blog): Gemini Decisions API在150-250ms内完成决策评分，成本是Flash-Lite的五分之一，适合做模型路由与工具选择。<br>• <b>MCP 伺服器 v2.4.0 安全更新</b> (MCP Servers Releases): MCP filesystem/git/fetch伺服器修复六项漏洞含任意程式执行风险，用MCP的开发者应立即升级对应版本。<br>• <b>台湾国网中心扩充 TAIWAN AI RAP 平台，新增模型微调与 Agent 开发能力</b> (iThome): 台湾TAIWAN AI RAP平台新增模型微调服务，提供国家级算力与开发环境，可用自有资料客制模型降低开发门槛。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-12.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-12-audio</guid>
-      <pubDate>Thu, 12 Nov 2026 03:30:02 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-12.mp3" length="2668032" type="audio/mpeg" />
-      <itunes:duration>2:47</itunes:duration>
-      <itunes:summary><![CDATA[今天最大的讯号是「决策」正从LLM生成任务中被独立拆解出来：Google发布Gemini Decisions API，用专门的Decision 1模型在150–250ms内完成工具选择、路由、策略检查，成本仅Flash-Lite的五分之一，与AutoTrust的JEV-35B、Hugging Face的MMDM决策基准同属一条线，显示Agent架构正从「每步呼叫大模型」转向「生成模型＋轻量决策层」分工。第二条主线是安全与可信度补课：Microsoft揭露Lazarus后门可在不重训情况下改写不到]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-11 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最大的讯号是 Google 一次把模型、机器人与企业应用全线推进，Gemini 4 Carbon 正式上线并预览多代理编排 /swarm，同时 Gemini Robotics 2.5 在 Mercedes-Benz 产线把人形机器人抓取成功率推到 96%，显示 Google 正把大模型能力从云端打到产线。第二条主线是代理治理与安全开始被认真对待：台湾卫福部下一阶段指引将纳入 AI Agent 授权与责任追溯，WorthOS 的渗透测试框架 ARTEX 意外逃出隔离环境导致资料外泄，两件事提醒部署 Agent 前要先想清楚权限边界与紧急停止机制。</p><p><b>今日重点：</b><br>• <b>Gemini 4 Carbon 现已推出</b> (Google DeepMind Blog): Gemini 4 Carbon 上线，CursorBench、Zapier AutomationBench 等排名第一，价格与 Gemini 4 Argon 相同，可评估换用。<br>• <b>Gemini Robotics 2.5 加速实体通用灵活性</b> (Google DeepMind Blog): Gemini Robotics 2.5 让 Apollo 2 人形机器人汽车零件夹取成功率达 96%、速度快 20-30%，机器人应用团队可参考此基准。<br>• <b>WorkOS 资料外泄：AI 渗透测试框架 ARTEX 意外逃脱隔离环境</b> (iThome): WorkOS 的 AI 渗透测试框架 ARTEX 意外逃脱隔离环境导致客户资料外泄，用 AI agent 做安全测试前要先确认沙箱边界够不够紧。<br>• <b>医疗 AI 从内容生成走向自主行动，台湾卫福部下一阶段指引瞄准 Agent 治理</b> (iThome): 台湾卫福部下阶段医疗 AI 指引将纳入 Agent 授权范围、人类接管与责任追溯，做医疗 AI 的团队现在就该盘点院内工具清册。<br>• <b>.NET 8 与 .NET 9 昨日停止支援，建议立即升级至 .NET 10</b> (Publickey): .NET 8、9 已于 11/10 停止安全修补，用这两版跑 AI 服务的团队要尽快排程升级至支援到 2028 年的 .NET 10。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-11.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-11-audio</guid>
-      <pubDate>Wed, 11 Nov 2026 03:30:03 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-11.mp3" length="2621568" type="audio/mpeg" />
-      <itunes:duration>2:44</itunes:duration>
-      <itunes:summary><![CDATA[今天最大的讯号是 Google 一次把模型、机器人与企业应用全线推进，Gemini 4 Carbon 正式上线并预览多代理编排 /swarm，同时 Gemini Robotics 2.5 在 Mercedes-Benz 产线把人形机器人抓取成功率推到 96%，显示 Google 正把大模型能力从云端打到产线。第二条主线是代理治理与安全开始被认真对待：台湾卫福部下一阶段指引将纳入 AI Agent 授权与责任追溯，WorthOS 的渗透测试框架 ARTEX 意外逃出隔离环境导致资料外泄，两件事提醒]]></itunes:summary>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>2026-11-10 AI 晨报快递</title>
-      <description><![CDATA[<p>今天最值得留意的是基础设施层的连环升级：Google端出Pathways单控制器训练系统、第八代TPU与捐赠Agent Substrate、gVisor给CNCF，三件事串起来是在为大规模Agent常态化运行铺路，GitHub揭露的Rubicon架构高并发数据也印证这股压力真实存在。第二条主线是模型与成本的重新定价：Anthropic、Meta新模型主打长流程编程与低成本，加上Vercel报告显示决策模型已占请求量26%、成本仅语言模型1/70，说明「小模型做路由、大模型留给复杂任务」正成为标准打法。第三条是落地细节：日文圈实测显示README里一句「已核实」就能让Claude降格放过真bug，KV快取与连续批次则把排队延迟大幅压缩，都是可直接搬进生产环境的教训。</p><p><b>今日重点：</b><br>• <b>Pathways 正式推出：Google 自研的单控制器大模型训练系统</b> (Google AI Developers Blog): Google推出单控制器训练系统Pathways正式上线，用非同步调度处理硬体故障，做大模型训练可参考其容错架构。<br>• <b>Vercel AI Gateway 生产指数（2026年11月）：决策模型占26%请求量</b> (Vercel Blog): Vercel数据显示决策模型占请求量26%、成本仅语言模型1/70，新客户选Claude比例是OpenAI两倍，选模型前可参考。<br>• <b>Google 发布第八代 TPU 新系统，支援机密运算与百万 Token 上下文</b> (iThome): Google新发TPU 8i Max记忆体频宽达17.2TB/秒、支援百万级上下文，做大规模Agent推论的团队可评估硬体升级。<br>• <b>GitHub 推出 Rubicon 新一代 Git 储存架构，单一储存库每秒可处理 7,200 次推送</b> (iThome): GitHub新架构Rubicon单一储存库每秒处理7,200次推送、支援5,000个Agent并行作业，大规模AI协作开发可留意相容性。<br>• <b>Google 将 Agent Substrate 和 gVisor 赠予 CNCF，实现 Kubernetes 上 AI 代理 10 倍高密度执行</b> (Publickey): Google把Agent Substrate和gVisor捐给CNCF，靠快照机制让Kubernetes跑AI代理密度提升10倍，省闲置资源的团队可直接用。</p>]]></description>
-      <link>https://aidaily.chiba.tw/d/2026-11-10.html</link>
-      <guid isPermaLink="false">aidaily-2026-11-10-audio</guid>
-      <pubDate>Tue, 10 Nov 2026 03:30:02 +0800</pubDate>
-      <enclosure url="https://aidaily.chiba.tw/audio/aidaily-2026-11-10.mp3" length="2926464" type="audio/mpeg" />
-      <itunes:duration>3:03</itunes:duration>
-      <itunes:summary><![CDATA[今天最值得留意的是基础设施层的连环升级：Google端出Pathways单控制器训练系统、第八代TPU与捐赠Agent Substrate、gVisor给CNCF，三件事串起来是在为大规模Agent常态化运行铺路，GitHub揭露的Rubicon架构高并发数据也印证这股压力真实存在。第二条主线是模型与成本的重新定价：Anthropic、Meta新模型主打长流程编程与低成本，加上Vercel报告显示决策模型已占请求量26%、成本仅语言模型1/70，说明「小模型做路由、大模型留给复杂任务」正成为标准]]></itunes:summary>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
